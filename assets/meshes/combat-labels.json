@@ -1,0 +1,675 @@
+{
+  "frames": [
+    {
+      "scale": 2.5,
+      "alpha": 127,
+      "rise": 0
+    },
+    {
+      "scale": 1.75,
+      "alpha": 191,
+      "rise": 0
+    },
+    {
+      "scale": 1.375,
+      "alpha": 223,
+      "rise": 0
+    },
+    {
+      "scale": 1.187999963760376,
+      "alpha": 240,
+      "rise": 0
+    },
+    {
+      "scale": 1.093999981880188,
+      "alpha": 248,
+      "rise": 0
+    },
+    {
+      "scale": 1.0470000505447388,
+      "alpha": 252,
+      "rise": 0
+    },
+    {
+      "scale": 1.0230000019073486,
+      "alpha": 254,
+      "rise": 0
+    },
+    {
+      "scale": 1.0119999647140503,
+      "alpha": 255,
+      "rise": 0
+    },
+    {
+      "scale": 1.00600004196167,
+      "alpha": 255,
+      "rise": 0
+    },
+    {
+      "scale": 1.003000020980835,
+      "alpha": 255,
+      "rise": 0
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 0
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 2
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 4
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 6
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 8
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 10
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 12
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 14
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 16
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 18
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 20
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 22
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 24
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 26
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 28
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 30
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 32
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 34
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 36
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 38
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 40
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 42
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 44
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 46
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 48
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 50
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 52
+    },
+    {
+      "scale": 1.0,
+      "alpha": 255,
+      "rise": 54
+    },
+    {
+      "scale": 1.0,
+      "alpha": 128,
+      "rise": 56
+    },
+    {
+      "scale": 1.0,
+      "alpha": 64,
+      "rise": 58
+    },
+    {
+      "scale": 1.0,
+      "alpha": 32,
+      "rise": 60
+    },
+    {
+      "scale": 1.0,
+      "alpha": 16,
+      "rise": 62
+    },
+    {
+      "scale": 1.0,
+      "alpha": 8,
+      "rise": 64
+    },
+    {
+      "scale": 1.0,
+      "alpha": 4,
+      "rise": 66
+    },
+    {
+      "scale": 1.0,
+      "alpha": 2,
+      "rise": 68
+    }
+  ],
+  "heightOffset": 60.0,
+  "damage": {
+    "frames": [
+      {
+        "widthScale": 5.0,
+        "alpha": 127
+      },
+      {
+        "widthScale": 4.333333492279053,
+        "alpha": 148
+      },
+      {
+        "widthScale": 3.6666667461395264,
+        "alpha": 170
+      },
+      {
+        "widthScale": 3.0,
+        "alpha": 191
+      },
+      {
+        "widthScale": 2.3333332538604736,
+        "alpha": 212
+      },
+      {
+        "widthScale": 1.6666666269302368,
+        "alpha": 233
+      },
+      {
+        "widthScale": 1,
+        "alpha": 255
+      },
+      {
+        "widthScale": 1,
+        "alpha": 255
+      },
+      {
+        "widthScale": 1,
+        "alpha": 255
+      },
+      {
+        "widthScale": 1,
+        "alpha": 255
+      },
+      {
+        "widthScale": 1,
+        "alpha": 255
+      },
+      {
+        "widthScale": 1,
+        "alpha": 255
+      },
+      {
+        "widthScale": 1,
+        "alpha": 255
+      },
+      {
+        "widthScale": 1,
+        "alpha": 255
+      },
+      {
+        "widthScale": 1,
+        "alpha": 255
+      },
+      {
+        "widthScale": 1,
+        "alpha": 255
+      },
+      {
+        "widthScale": 1,
+        "alpha": 203
+      },
+      {
+        "widthScale": 1,
+        "alpha": 152
+      },
+      {
+        "widthScale": 1,
+        "alpha": 101
+      },
+      {
+        "widthScale": 1,
+        "alpha": 50
+      }
+    ],
+    "pixelOffset": 0.5,
+    "clamp": [
+      32.0,
+      9.0,
+      767.0,
+      590.0
+    ],
+    "glyphRects": {
+      "1": [
+        [
+          -10.0,
+          9.0
+        ]
+      ],
+      "2": [
+        [
+          -14.0,
+          5.0
+        ],
+        [
+          0,
+          19.0
+        ]
+      ],
+      "3": [
+        [
+          -14.0,
+          5.0
+        ],
+        [
+          0,
+          19.0
+        ],
+        [
+          14.0,
+          33.0
+        ]
+      ],
+      "4": [
+        [
+          -28.0,
+          -9.0
+        ],
+        [
+          -14.0,
+          5.0
+        ],
+        [
+          0,
+          19.0
+        ],
+        [
+          14.0,
+          33.0
+        ]
+      ]
+    },
+    "halfHeight": 11.0,
+    "uvStep": 0.10000000149011612,
+    "smallDivisor": 2.0,
+    "randomModulus": 20,
+    "randomMax": 32767,
+    "jitterSubtract": 10.0,
+    "heightOffset": 50.0,
+    "types": {
+      "0": "ui_play_damfont1.tga",
+      "1": "ui_play_damfont2.tga",
+      "2": "ui_play_damfont3.tga",
+      "4": "ui_play_damfont1.tga",
+      "5": "ui_play_damfont2.tga"
+    }
+  },
+  "playerPlate": {
+    "heightOffset": 35.0,
+    "plateRect": [
+      -46,
+      -10,
+      45,
+      9
+    ],
+    "gaugeRect": [
+      -42,
+      -7,
+      42,
+      7
+    ],
+    "levelTagRect": [
+      -22,
+      7,
+      1,
+      22
+    ],
+    "levelDigitRect": [
+      -6,
+      -6,
+      5,
+      5
+    ],
+    "levelOrigin": [
+      10,
+      15
+    ],
+    "levelOverlap": 5,
+    "levelMask": 255,
+    "levelUVOffset": 0.0,
+    "levelUVStep": 0.10000000149011612,
+    "levelVRange": [
+      0,
+      0.5
+    ],
+    "highThreshold": 76,
+    "lowThreshold": 35,
+    "pixelOffset": 0.5,
+    "plateAsset": "ui_play_name_user_plate.dds",
+    "gaugeAssets": [
+      "ui_play_name_user_gauge1.tga",
+      "ui_play_name_user_gauge2.tga",
+      "ui_play_name_user_gauge3.tga"
+    ],
+    "levelTagAsset": "ui_play_name_lvtag.dds",
+    "levelDigitsAsset": "ui_play_minidigit.dds"
+  },
+  "mainHud": {
+    "backgroundRect": [
+      10,
+      10,
+      315,
+      67
+    ],
+    "lifeRect": [
+      73,
+      23,
+      305,
+      34
+    ],
+    "transformRect": [
+      69,
+      40,
+      242,
+      46
+    ],
+    "pixelOffset": 0.5,
+    "lifeWidth": 232.0,
+    "transformWidth": 173.0,
+    "highThreshold": 76,
+    "lowThreshold": 30,
+    "backgroundAsset": "ui_play_int_back.tga",
+    "lifeAssets": [
+      "ui_play_int_life.tga",
+      "ui_play_int_life2.tga",
+      "ui_play_int_life3.tga"
+    ],
+    "transformAssets": [
+      "ui_play_int_tg_trans.tga",
+      "ui_play_int_tg_trans1.tga"
+    ],
+    "transformGauge": {
+      "denominator": 1000.0,
+      "passiveRate": 0.699999988079071,
+      "sectorMode": 2,
+      "eventScale": 10.0,
+      "eventKinds": {
+        "outgoing": 3,
+        "incoming": 4
+      }
+    }
+  },
+  "nameFont": {
+    "face": "Courier New Bold",
+    "family": "Courier New",
+    "weight": 400,
+    "gdiHeight": 16,
+    "cssSize": 13,
+    "color": "#ffffff",
+    "format": 261,
+    "shadow": false
+  },
+  "mercenaryHud": {
+    "maxSummons": 3,
+    "countCenter": [
+      175,
+      78
+    ],
+    "digitRect": [
+      -6,
+      -6,
+      5,
+      5
+    ],
+    "digitAdvance": 12,
+    "digitUVStep": 0.10000000149011612,
+    "digitUVOffset": 0.0,
+    "digitVRange": [
+      0,
+      0.5
+    ],
+    "digitAsset": "ui_play_minidigit.dds",
+    "pixelOffset": 0.5,
+    "plateAnchor": [
+      210,
+      62
+    ]
+  },
+  "monsterPlate": {
+    "heightOffset": 135.0,
+    "plateRect": [
+      -46,
+      -10,
+      45,
+      9
+    ],
+    "gaugeRect": [
+      -42,
+      -7,
+      42,
+      7
+    ],
+    "highThreshold": 76,
+    "lowThreshold": 35,
+    "pixelOffset": 0.5
+  },
+  "labels": {
+    "0": {
+      "asset": "ui_text_battery.tga",
+      "label": "Trans gauge recharge"
+    },
+    "1": {
+      "asset": "ui_text_col.tga",
+      "label": "Coin pickup"
+    },
+    "2": {
+      "asset": "ui_text_counter.tga",
+      "label": "Counter"
+    },
+    "3": {
+      "asset": "ui_text_crthit.tga",
+      "label": "Critical hit"
+    },
+    "4": {
+      "asset": "ui_text_hpup.tga",
+      "label": "HP recovery"
+    },
+    "5": {
+      "asset": "ui_text_miss.tga",
+      "label": "Evade"
+    },
+    "6": {
+      "asset": "ui_text_nobul.tga",
+      "label": "No bullet"
+    },
+    "7": {
+      "asset": "ui_text_rebirth.tga",
+      "label": "Rebirth"
+    },
+    "8": {
+      "asset": "ui_text_shell.tga",
+      "label": "Ammo reload"
+    },
+    "9": {
+      "asset": "ui_text_strans.tga",
+      "label": "Transformation"
+    },
+    "10": {
+      "asset": "ui_text_gcrush.tga",
+      "label": "Guard crush"
+    }
+  },
+  "evidence": [
+    "813-native-combat-label-initialize.json",
+    "817-native-combat-label-tick.json",
+    "818-native-combat-label-draw.json",
+    "820-native-combat-label-draw-assembly.json",
+    "821-native-combat-label-height-offset.json",
+    "832-native-player-height-stat-population.json",
+    "836-native-monster-health-plate-draw.json",
+    "837-native-health-percentage.json",
+    "840-native-monster-health-plate-draw-assembly.json",
+    "845-native-monster-plate-world-anchor.json",
+    "846-native-monster-plate-world-anchor-assembly.json",
+    "847-native-hud-pixel-offset.json",
+    "848-native-monster-nameplate-height-a.json",
+    "849-native-monster-nameplate-height-b.json",
+    "274-native-hud-init.json",
+    "458-damage-display-tick.json",
+    "460-damage-glyph-draw.json",
+    "851-damage-record-append.json",
+    "852-damage-glyph-rectangle.json",
+    "853-damage-glyph-constants.json",
+    "854-damage-animation-constants.json",
+    "855-damage-animation-initialize-assembly.json",
+    "857-damage-artwork-initialize.json",
+    "859-damage-fade-step.json",
+    "860-damage-glyph-draw-assembly.json",
+    "862-damage-artwork-table.json",
+    "864-damage-spawn-height.json",
+    "865-damage-artwork-names.json",
+    "870-damage-outgoing-append-assembly.json",
+    "871-damage-integer-rectangle-assembly.json",
+    "732-native-sector-player-hit-receive-assembly.json",
+    "872-damage-player-guard-type.json",
+    "873-damage-player-normal-type.json",
+    "876-damage-random-integer-source.json",
+    "878-damage-draw-clamps-constants.json",
+    "879-damage-player-hit-owner-load.json",
+    "880-damage-rectangle-thunk.json",
+    "882-player-nameplate-xrefs.json",
+    "883-player-nameplate-draw-assembly.json",
+    "884-player-level-digit-uv-offset.json",
+    "885-player-nameplate-callers.json",
+    "886-player-nameplate-artwork-paths.json",
+    "887-player-level-artwork-path.json",
+    "888-player-level-tag-path.json",
+    "889-player-nameplate-world-caller.json",
+    "890-player-hud-fixed-caller.json",
+    "891-player-nameplate-world-assembly.json",
+    "892-player-display-position-getter.json",
+    "894-player-healthplate-draw-fresh.json",
+    "895-player-display-matrix-translation.json",
+    "897-player-display-position-assembly.json",
+    "898-player-death-visibility-transition.json",
+    "899-sector-player-nameplate-caller.json",
+    "901-main-hud-widget-draw.json",
+    "902-main-hud-widget-assembly.json",
+    "903-main-hud-life-artwork-paths.json",
+    "904-main-hud-gauge-draw.json",
+    "905-main-hud-gauge-assembly.json",
+    "907-main-hud-render-callsite-assembly.json",
+    "908-main-hud-gauge-widths.json",
+    "911-transform-gauge-change.json",
+    "912-transform-gauge-tick.json",
+    "914-transform-gauge-tick-assembly.json",
+    "915-transform-gauge-growth-constants.json",
+    "916-transform-gauge-denominator.json",
+    "918-player-inactive-gauge-exclusion.json",
+    "921-transform-gauge-capacity-stat.json",
+    "923-transform-gauge-main-tick.json",
+    "924-transform-gauge-artwork-paths.json",
+    "925-main-hud-constructor.json",
+    "926-main-hud-reset.json",
+    "928-transform-event-change-callers.json",
+    "929-sector-transform-event-dispatch.json",
+    "932-transform-event-action-route.json",
+    "936-player-damage-apply-xrefs.json",
+    "940-player-damage-apply-callers.json",
+    "942-transform-event-input-assembly.json",
+    "944-player-damage-gauge-assembly.json",
+    "951-sector-rule-mode-binding.json",
+    "952-transform-event-change-assembly-fresh.json",
+    "953-sector-incoming-gauge-apply.json",
+    "954-transform-event-helper-fresh.json",
+    "723-native-sector-guard-action-implementation.json",
+    "2008-font-ui-draw-init.json",
+    "2008-font-nameplate-draw.json",
+    "2152-merc-hud-5d13e0.json",
+    "2153-merc-hud-5d13e0-asm.json"
+  ],
+  "limitations": [
+    "Original label math/artwork and normal player height recovered. Browser projection/raster and font parity remain unverified. Transformed player HUD is outside this export.",
+    "Damage jitter uses native rand range/modulo with a browser random stream; the original shared CRT seed/order is not reproduced.",
+    "Ordinary local player plate only; native display-offset interpolation, offscreen teammate plates, transformed/owner overlays and native name-font rasterization remain outside this integration.",
+    "Ordinary passive and Sector hit transformation recharge only; activation, transformed drain, action69 rates and non-Sector event branches remain outside this contract."
+  ]
+}

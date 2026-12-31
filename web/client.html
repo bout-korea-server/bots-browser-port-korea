@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>BOTS — 온라인 게임</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23161822'/%3E%3Ctext x='16' y='23' font-family='Arial,sans-serif' font-weight='bold' font-size='20' text-anchor='middle' fill='%23e58d2e'%3EB%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/src/client.css">
+  <script type="importmap">{"imports":{"three":"/vendor/three/build/three.module.js","three/addons/":"/vendor/three/examples/jsm/"}}</script>
+</head>
+<body>
+  <main id="game-shell" aria-label="BOTS game client">
+    <div id="game-position"><div id="game" class="stage" aria-label="Original 800 by 600 game interface"></div></div>
+  </main>
+  <footer hidden style="display:none!important"><span id="connection-status">불러오는 중…</span><a id="register-link" href="/register">계정 만들기</a><span id="mod-footer-slot" class="mod-footer-slot"></span><label class="wide-mode-label">화면 <select id="wide-mode" aria-label="화면 비율"><option value="auto">자동 와이드</option><option value="16:9">16:9</option><option value="21:9">21:9</option><option value="4:3">4:3</option></select></label><label class="wide-mode-label">FPS <select id="frame-target" aria-label="목표 프레임"><option value="60">60</option><option value="100">100</option></select></label><span id="render-fps" hidden></span><button id="fullscreen-toggle" type="button">전체 화면</button><button id="audio-toggle" type="button">소리 켜짐</button><label class="audio-volume"><span>음량</span><input id="audio-volume" type="range" min="0" max="100" step="1" value="100" aria-label="Master volume"></label><label class="audio-blur-mute"><input id="audio-mute-blur" type="checkbox"><span>비활성 창 음소거</span></label></footer>
+  <div id="mod-overlay-root" class="mod-overlay-root" hidden></div>
+  <script type="module" src="/src/client.js"></script>
+</body></html>

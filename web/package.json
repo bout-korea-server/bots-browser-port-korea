@@ -1,0 +1,1 @@
+{"name":"bots-browser-port","private":true,"version":"0.2.0","type":"module","scripts":{"start":"node server.mjs","check":"node scripts/check-syntax.mjs","test":"node --test test/*.test.mjs"},"dependencies":{"mysql2":"^3.27.0","node-datachannel":"^0.33.6","three":"0.187.0"}}

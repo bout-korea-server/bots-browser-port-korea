@@ -1,0 +1,500 @@
+{
+ "sectors": [
+  {
+   "row": 0,
+   "folder": "planet01_dun01",
+   "images": [
+    "..\\iobjs\\iobj_tong",
+    "planet01_mon01",
+    "planet01_mon02",
+    "planet01_mon03",
+    "planet01_mon04",
+    "planet01_monxx"
+   ]
+  },
+  {
+   "row": 1,
+   "folder": "planet02_dun01",
+   "images": [
+    "..\\iobjs\\iobj_tong",
+    "planet01_mon01",
+    "planet01_mon02",
+    "planet01_mon03"
+   ]
+  },
+  {
+   "row": 2,
+   "folder": "planet03_dun01",
+   "images": [
+    "..\\iobjs\\iobj_tong",
+    "planet02_boss01a",
+    "planet02_mon01",
+    "planet02_mon02",
+    "planet02_mon03",
+    "planet02_mon04"
+   ]
+  },
+  {
+   "row": 3,
+   "folder": "planet_elite01",
+   "images": [
+    "..\\iobjs\\iobj_tong",
+    "planet01_mon01",
+    "planet02_boss01a",
+    "planet02_mon01",
+    "planet02_mon02",
+    "planet02_mon03",
+    "planet02_mon04"
+   ]
+  },
+  {
+   "row": 4,
+   "folder": "planet04_dun01",
+   "images": [
+    "..\\iobjs\\iobj_tong",
+    "planet01_mon03",
+    "planet02_boss01b",
+    "planet02_mon01",
+    "planet02_mon02",
+    "planet02_mon03",
+    "planet02_mon04"
+   ]
+  },
+  {
+   "row": 5,
+   "folder": "planet04_dun02",
+   "images": [
+    "..\\iobjs\\iobj_tong",
+    "planet01_mon02",
+    "planet01_mon03",
+    "planet02_mon01",
+    "planet02_mon03",
+    "planet02_mon04"
+   ]
+  },
+  {
+   "row": 6,
+   "folder": "planet05_dun01",
+   "images": [
+    "..\\iobjs\\iobj_tong",
+    "planet01_mon01",
+    "planet01_mon02",
+    "planet01_mon03",
+    "planet02_boss01c",
+    "planet02_mon01",
+    "planet02_mon04"
+   ]
+  },
+  {
+   "row": 7,
+   "folder": "planet06_dun01",
+   "images": [
+    "..\\iobjs\\iobj_tong",
+    "planet01_mon01",
+    "planet01_mon02",
+    "planet01_mon03",
+    "planet02_boss01c",
+    "planet02_mon01",
+    "planet02_mon02",
+    "planet02_mon04"
+   ]
+  },
+  {
+   "row": 8,
+   "folder": "planet_elite02",
+   "images": [
+    "..\\iobjs\\iobj_tong",
+    "planet01_mon01",
+    "planet01_mon02",
+    "planet01_mon03",
+    "planet02_boss01c",
+    "planet02_mon01",
+    "planet02_mon04"
+   ]
+  },
+  {
+   "row": 9,
+   "folder": "planet07_dun01",
+   "images": [
+    "..\\iobjs\\iobj_tong",
+    "planet01_mon03",
+    "planet03_boss01a",
+    "planet03_mon01",
+    "planet03_mon02",
+    "planet03_mon03",
+    "planet03_mon04"
+   ]
+  },
+  {
+   "row": 10,
+   "folder": "planet08_dun01",
+   "images": [
+    "..\\iobjs\\iobj_tong",
+    "planet01_mon03",
+    "planet03_boss01b",
+    "planet03_mon01",
+    "planet03_mon02",
+    "planet03_mon03",
+    "planet03_mon04",
+    "planet03_mon04a"
+   ]
+  },
+  {
+   "row": 11,
+   "folder": "planet09_dun01",
+   "images": [
+    "..\\iobjs\\iobj_tong",
+    "planet01_mon01",
+    "planet01_mon03",
+    "planet02_boss01c",
+    "planet02_mon02",
+    "planet02_mon03",
+    "planet02_mon04",
+    "planet03_boss01b",
+    "planet03_mon01",
+    "planet03_mon02",
+    "planet03_mon03",
+    "planet03_mon04"
+   ]
+  },
+  {
+   "row": 12,
+   "folder": "planet_elite03",
+   "images": [
+    "..\\iobjs\\iobj_tong",
+    "planet01_mon01",
+    "planet03_boss01a",
+    "planet03_mon01",
+    "planet03_mon02",
+    "planet03_mon03",
+    "planet03_mon04"
+   ]
+  },
+  {
+   "row": 13,
+   "folder": "planet11_dun01",
+   "images": [
+    "..\\iobjs\\iobj_tong",
+    "planet01_mon03",
+    "planet03_boss01c",
+    "planet03_mon01",
+    "planet03_mon02",
+    "planet03_mon03",
+    "planet03_mon04"
+   ]
+  },
+  {
+   "row": 14,
+   "folder": "planet12_dun02",
+   "images": [
+    "..\\iobjs\\iobj_crane",
+    "..\\iobjs\\iobj_lbox",
+    "..\\iobjs\\iobj_tong",
+    "planet01_mon03",
+    "planet01_mon04",
+    "planet02_mon04",
+    "planet04_mon02",
+    "planet04_mon03",
+    "planet04_mon04"
+   ]
+  },
+  {
+   "row": 15,
+   "folder": "planet12_dun01",
+   "images": [
+    "..\\iobjs\\iobj_crane",
+    "..\\iobjs\\iobj_lbox",
+    "..\\iobjs\\iobj_tong",
+    "planet01_mon03",
+    "planet01_mon04",
+    "planet04_mon01",
+    "planet04_mon02",
+    "planet04_mon03",
+    "planet04_mon04"
+   ]
+  },
+  {
+   "row": 16,
+   "folder": "planet_elite04",
+   "images": [
+    "..\\iobjs\\iobj_lbox",
+    "..\\iobjs\\iobj_tong",
+    "planet01_mon01",
+    "planet03_boss01c",
+    "planet03_mon01",
+    "planet03_mon02",
+    "planet03_mon03",
+    "planet03_mon04"
+   ]
+  },
+  {
+   "row": 17,
+   "folder": "planet13_dun01",
+   "images": [
+    "..\\iobjs\\iobj_crane",
+    "..\\iobjs\\iobj_crane_hi",
+    "..\\iobjs\\iobj_lbox",
+    "..\\iobjs\\iobj_tong",
+    "planet01_mon03",
+    "planet01_mon04",
+    "planet04_boss01",
+    "planet04_mon02",
+    "planet04_mon03",
+    "planet04_mon04"
+   ]
+  },
+  {
+   "row": 18,
+   "folder": "planet14_dun01",
+   "images": [
+    "..\\iobjs\\iobj_fboost",
+    "..\\iobjs\\iobj_lhuddle",
+    "..\\iobjs\\iobj_tong",
+    "..\\iobjs\\iobj_ubwheel",
+    "planet01_mon03",
+    "planet05_boss01",
+    "planet05_boss02",
+    "planet05_mon01",
+    "planet05_mon02",
+    "planet05_mon03",
+    "planet05_mon05a",
+    "planet05_mon05b",
+    "planet05_mon05c",
+    "planet05_mon05d",
+    "planet05_mon05e"
+   ]
+  },
+  {
+   "row": 19,
+   "folder": "planet_elite05",
+   "images": [
+    "..\\iobjs\\iobj_crane",
+    "..\\iobjs\\iobj_crane_hi",
+    "..\\iobjs\\iobj_lbox",
+    "..\\iobjs\\iobj_tong",
+    "planet01_mon01",
+    "planet01_mon03",
+    "planet01_mon04",
+    "planet04_boss01",
+    "planet04_mon02",
+    "planet04_mon03",
+    "planet04_mon04"
+   ]
+  },
+  {
+   "row": 20,
+   "folder": "planet15_dun01",
+   "images": [
+    "..\\iobjs\\iobj_fboost",
+    "..\\iobjs\\iobj_lhuddle",
+    "..\\iobjs\\iobj_tong",
+    "..\\iobjs\\iobj_ubwheel",
+    "..\\iobjs\\iobj_vigor",
+    "planet00_dummy",
+    "planet01_mon01",
+    "planet01_mon03",
+    "planet05_boss01",
+    "planet05_boss02a",
+    "planet05_mon01",
+    "planet05_mon02",
+    "planet05_mon03",
+    "planet05_mon05a",
+    "planet05_mon05b",
+    "planet05_mon05c",
+    "planet05_mon05d",
+    "planet05_mon05e"
+   ]
+  },
+  {
+   "row": 21,
+   "folder": "planet_elite06",
+   "images": [
+    "..\\iobjs\\iobj_fboost",
+    "..\\iobjs\\iobj_lhuddle",
+    "..\\iobjs\\iobj_tong",
+    "..\\iobjs\\iobj_ubwheel",
+    "planet01_mon01",
+    "planet05_boss01",
+    "planet05_boss02",
+    "planet05_mon01",
+    "planet05_mon02",
+    "planet05_mon04",
+    "planet05_mon05a",
+    "planet05_mon05b",
+    "planet05_mon05c",
+    "planet05_mon05d",
+    "planet05_mon05e"
+   ]
+  },
+  {
+   "row": 22,
+   "folder": "planet16_dun01",
+   "images": [
+    "..\\iobjs\\iobj_lbox",
+    "..\\iobjs\\iobj_tong",
+    "..\\iobjs\\iobj_vigor",
+    "planet01_mon03",
+    "planet01_mon04",
+    "planet04_mon02",
+    "planet04_mon03",
+    "planet04_mon04",
+    "planet05_boss01",
+    "planet05_boss03",
+    "planet05_mon01",
+    "planet05_mon02",
+    "planet05_mon03"
+   ]
+  },
+  {
+   "row": 23,
+   "folder": "planet_elite07",
+   "images": [
+    "..\\iobjs\\iobj_fboost",
+    "..\\iobjs\\iobj_lhuddle",
+    "..\\iobjs\\iobj_tong",
+    "..\\iobjs\\iobj_ubwheel",
+    "..\\iobjs\\iobj_vigor",
+    "planet00_dummy",
+    "planet01_mon01",
+    "planet05_boss01",
+    "planet05_boss02a",
+    "planet05_mon01",
+    "planet05_mon02",
+    "planet05_mon03",
+    "planet05_mon05a",
+    "planet05_mon05b",
+    "planet05_mon05c",
+    "planet05_mon05d",
+    "planet05_mon05e"
+   ]
+  },
+  {
+   "row": 24,
+   "folder": "planet17_dun01",
+   "images": [
+    "..\\iobjs\\iobj_cannon01",
+    "..\\iobjs\\iobj_cannon02",
+    "..\\iobjs\\iobj_cannon03",
+    "..\\iobjs\\iobj_cannon04",
+    "..\\iobjs\\iobj_control",
+    "..\\iobjs\\iobj_lbox",
+    "..\\iobjs\\iobj_tong",
+    "..\\iobjs\\iobj_vigor",
+    "planet01_mon01",
+    "planet01_mon03",
+    "planet03_boss01c",
+    "planet03_mon03a",
+    "planet03_mon04b",
+    "planet05_boss01",
+    "planet05_mon03"
+   ]
+  },
+  {
+   "row": 25,
+   "folder": "planet_elite08",
+   "images": [
+    "..\\iobjs\\iobj_cannon01",
+    "..\\iobjs\\iobj_cannon02",
+    "..\\iobjs\\iobj_cannon03",
+    "..\\iobjs\\iobj_control",
+    "..\\iobjs\\iobj_lbox",
+    "..\\iobjs\\iobj_tong",
+    "..\\iobjs\\iobj_vigor",
+    "planet01_mon01",
+    "planet03_boss01c",
+    "planet03_mon03a",
+    "planet03_mon04b",
+    "planet05_boss01",
+    "planet05_mon03"
+   ]
+  },
+  {
+   "row": 26,
+   "folder": "planet18_dun01",
+   "images": [
+    "..\\iobjs\\iobj_tong",
+    "planet01_mon03",
+    "planet05_mon03",
+    "planet06_mon04c",
+    "planet08_boss01a",
+    "planet08_mon001b",
+    "planet08_mon01c",
+    "planet08_mon02a",
+    "planet08_mon03",
+    "planet08_mon04a",
+    "planet08_mon04b"
+   ]
+  },
+  {
+   "row": 27,
+   "folder": "planet_elite09",
+   "images": [
+    "..\\iobjs\\iobj_tong",
+    "..\\iobjs\\iobj_vigor",
+    "planet01_mon01",
+    "planet03_mon01",
+    "planet05_mon03",
+    "planet06_mon04c",
+    "planet08_boss02a",
+    "planet08_mon001b",
+    "planet08_mon01c",
+    "planet08_mon02a",
+    "planet08_mon04a",
+    "planet08_mon04b"
+   ]
+  },
+  {
+   "row": 28,
+   "folder": "planet19_dun01",
+   "images": [
+    "..\\iobjs\\iobj_tong",
+    "planet01_mon03",
+    "planet03_mon01",
+    "planet05_mon03",
+    "planet06_mon04c",
+    "planet08_boss02a",
+    "planet08_mon001b",
+    "planet08_mon01c",
+    "planet08_mon02a",
+    "planet08_mon04a",
+    "planet08_mon04b"
+   ]
+  },
+  {
+   "row": 29,
+   "folder": "planet20_dun01",
+   "images": [
+    "..\\iobjs\\iobj_fboost",
+    "..\\iobjs\\iobj_lbox",
+    "..\\iobjs\\iobj_tong",
+    "planet01_mon03",
+    "planet01_mon04",
+    "planet02_boss01b",
+    "planet02_mon03",
+    "planet03_mon01",
+    "planet04_boss01",
+    "planet04_mon04",
+    "planet05_mon02",
+    "planet09_boss01"
+   ]
+  },
+  {
+   "row": 30,
+   "folder": "planet_elite10",
+   "images": [
+    "..\\iobjs\\iobj_fboost",
+    "..\\iobjs\\iobj_lbox",
+    "..\\iobjs\\iobj_tong",
+    "planet01_mon03",
+    "planet01_mon04",
+    "planet02_boss01b",
+    "planet02_mon03",
+    "planet03_mon01",
+    "planet04_boss01",
+    "planet04_mon04",
+    "planet05_mon02",
+    "planet09_boss01"
+   ]
+  }
+ ]
+}

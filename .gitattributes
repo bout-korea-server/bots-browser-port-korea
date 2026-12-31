@@ -1,0 +1,15 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+*.png binary
+*.webp binary
+*.jpg binary
+*.jpeg binary
+*.mp3 binary
+*.ogg binary
+*.tga binary
+*.dds binary
+*.jar binary
+*.bin binary
+*.[bovf][a-z0-9][0-3] binary

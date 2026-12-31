@@ -1,0 +1,42 @@
+{
+  "sources": {
+    "normal": "Normal enemies",
+    "elite": "Enemies on Elite maps",
+    "boss": "Final bosses",
+    "subboss": "Sub-bosses",
+    "breakable": "Barrels and breakable objects"
+  },
+  "items": {
+    "box": "Reward box",
+    "botStract": "Bot-stract reward box",
+    "1": "Oil collectible 1",
+    "2": "Oil collectible 2",
+    "3": "Oil collectible 3",
+    "4": "Oil collectible 4",
+    "5": "Health recharge",
+    "6": "Rebirth",
+    "7": "Stun bomb",
+    "8": "Damage bomb",
+    "9": "Transform gauge recharge",
+    "10": "Field-Gun ammo"
+  },
+  "boxModels": {
+    "18": "Red · pdi_30",
+    "19": "Red · pdi_31",
+    "20": "Red · pdi_32",
+    "21": "Brown · pdi_33",
+    "22": "Brown · pdi_34",
+    "23": "Brown · pdi_35",
+    "35": "Blue · pdi_52",
+    "36": "Blue · pdi_53",
+    "38": "pdi_43",
+    "39": "pdi_42",
+    "51": "pdi_36",
+    "52": "pdi_54",
+    "53": "pdi_37",
+    "54": "pdi_38",
+    "55": "pdi_39",
+    "56": "pdi_39_t",
+    "57": "pdi_39_m"
+  }
+}

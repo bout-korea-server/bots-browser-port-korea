@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BOTS — Create Account</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23161822'/%3E%3Ctext x='16' y='23' font-family='Arial,sans-serif' font-weight='bold' font-size='20' text-anchor='middle' fill='%23e58d2e'%3EB%3C/text%3E%3C/svg%3E">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #17181d;
+      --panel: #22252e;
+      --border: #3a3f4d;
+      --text: #e8ecf2;
+      --muted: #98a2b3;
+      --accent: #e58d2e;
+      --ok: #5cd675;
+      --err: #ff6b6b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Segoe UI", system-ui, sans-serif;
+    }
+    main {
+      width: min(460px, 92vw);
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 24px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 18px; margin: 0; }
+    .links { display: flex; gap: 12px; font-size: 13px; }
+    a { color: #79b8ff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    p.hint {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.45;
+    }
+    form { display: grid; gap: 12px; }
+    label { display: grid; gap: 6px; font-size: 13px; font-weight: 600; }
+    label[hidden] { display: none; }
+    input {
+      width: 100%;
+      padding: 9px 11px;
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      background: #14161c;
+      color: var(--text);
+      font: inherit;
+    }
+    .row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+    .row.with-coins {
+      grid-template-columns: 1fr 130px;
+    }
+    .actions {
+      display: flex;
+      gap: 10px;
+      margin-top: 6px;
+    }
+    button {
+      padding: 9px 16px;
+      border-radius: 5px;
+      border: 1px solid #8a561e;
+      background: var(--accent);
+      color: #111;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    button:disabled { opacity: 0.6; cursor: progress; }
+    .status {
+      margin-top: 14px;
+      min-height: 20px;
+      font-size: 13px;
+      line-height: 1.4;
+    }
+    .status.ok { color: var(--ok); }
+    .status.err { color: var(--err); }
+    code { color: #d8dee9; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Create Account</h1>
+      <nav class="links">
+        <a href="/">Back to Login</a>
+      </nav>
+    </header>
+    <p class="hint">
+      Create an account to play BOTS in your browser. You will choose and name your starter bot on first login.
+    </p>
+    <form id="register-form">
+      <label>
+        아이디 (한글·영문·숫자·밑줄 3~20글자)
+        <input id="username" name="username" required minlength="3" maxlength="20" pattern="[A-Za-z0-9_가-힣]{3,20}" autocomplete="username" autofocus>
+      </label>
+      <label>
+        비밀번호 (3~32글자)
+        <input id="password" name="password" type="password" required minlength="3" maxlength="32" autocomplete="new-password">
+      </label>
+      <label>
+        비밀번호 확인
+        <input id="confirm-password" name="confirmPassword" type="password" required minlength="3" maxlength="32" autocomplete="new-password">
+      </label>
+      <div id="email-coins-row" class="row">
+        <label>
+          이메일 (선택)
+          <input id="email" name="email" maxlength="40" placeholder="player@example.com">
+        </label>
+        <label id="coins-field" hidden>
+          Start Coins
+          <input id="coins" name="coins" type="number" min="0" max="99999999" value="0">
+        </label>
+      </div>
+      <div class="actions">
+        <button id="submit" type="submit">Create Account</button>
+      </div>
+    </form>
+    <div id="status" class="status" role="status"></div>
+  </main>
+  <script type="module">
+    const form = document.getElementById('register-form');
+    const submit = document.getElementById('submit');
+    const status = document.getElementById('status');
+    const coinsField = document.getElementById('coins-field');
+    const emailCoinsRow = document.getElementById('email-coins-row');
+    let regConfig = { registrationEnabled: true, defaultStartingCoins: 0, allowCustomRegistrationCoins: false };
+
+    async function loadRegistrationPolicy() {
+      try {
+        const res = await fetch('/api/registration-config');
+        if (!res.ok) return;
+        regConfig = await res.json();
+        form.coins.value = String(regConfig.defaultStartingCoins ?? 0);
+        if (regConfig.allowCustomRegistrationCoins === true) {
+          coinsField.hidden = false;
+          emailCoinsRow.classList.add('with-coins');
+        } else {
+          coinsField.hidden = true;
+          emailCoinsRow.classList.remove('with-coins');
+        }
+        if (!regConfig.registrationEnabled) {
+          for (const el of form.elements) el.disabled = true;
+          status.className = 'status err';
+          status.textContent = 'Account registration is currently closed.';
+        }
+      } catch { /* keep safe defaults */ }
+    }
+    void loadRegistrationPolicy();
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (form.password.value !== form.confirmPassword.value) {
+        status.className = 'status err';
+        status.textContent = 'Passwords do not match.';
+        form.confirmPassword.focus();
+        return;
+      }
+      submit.disabled = true;
+      status.className = 'status';
+      status.textContent = 'Creating account...';
+      const payload = {
+        username: form.username.value.trim(),
+        password: form.password.value,
+        email: form.email.value.trim(),
+      };
+      if (regConfig.allowCustomRegistrationCoins === true) {
+        payload.coins = Number(form.coins.value || 0);
+      }
+      try {
+        const response = await fetch('/api/register', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+        });
+        const body = await response.json();
+        if (!response.ok) throw new Error(body.error || 'Registration failed');
+        status.className = 'status ok';
+        const codeEl = document.createElement('code');
+        codeEl.textContent = String(body.username ?? '');
+        const linkEl = document.createElement('a');
+        linkEl.href = '/';
+        linkEl.textContent = 'Open Game Login';
+        status.replaceChildren(
+          document.createTextNode('Created account '),
+          codeEl,
+          document.createTextNode('. '),
+          linkEl,
+        );
+        form.reset();
+        form.coins.value = String(regConfig.defaultStartingCoins ?? 0);
+      } catch (error) {
+        status.className = 'status err';
+        status.textContent = error.message || 'Registration failed';
+      } finally {
+        submit.disabled = !regConfig.registrationEnabled;
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# dungeon=<id>  monstros=<total>  gatekeeper=<typ>
+# aprendido automaticamente jogando; editar a mao se precisar
+dungeon=0  monstros=38  gatekeeper=11
+dungeon=2  monstros=29  gatekeeper=4
+dungeon=4  monstros=36  gatekeeper=24
+dungeon=6  monstros=17  gatekeeper=30

@@ -1,0 +1,106 @@
+{
+  "types": {
+    "coefficient": {"min": -65535, "max": 65535, "step": "any"},
+    "multiplier": {"min": 0, "max": 16, "step": "any"},
+    "percent": {"min": 0, "max": 100, "step": "any"},
+    "word": {"min": 0, "max": 65535, "step": 1},
+    "signedWord": {"min": -32768, "max": 32767, "step": 1},
+    "amount": {"min": 0, "max": 2147483647, "step": 1},
+    "level": {"min": 1, "max": 125, "step": 1},
+    "partySize": {"min": 1, "max": 8, "step": 1},
+    "name": {"maxLength": 80},
+    "difficulty": {"options": {"normal": "Normal", "elite": "Elite"}},
+    "outcome": {"options": {"clear": "Clear", "defeat": "Defeat", "timeout": "Time Over"}},
+    "yesNo": {"options": {"yes": "Yes", "no": "No"}},
+    "botType": {"options": {"surge": "Surge", "patch": "Patch", "ram": "Ram"}},
+    "map": {"catalog": "maps"},
+    "enemy": {"catalog": "enemies"},
+    "source": {"catalog": "sources"}
+  },
+  "fields": [
+    {"label": "Reward coefficients", "fields": [
+      ["clearMultiplier", "Clear reward multiplier", "multiplier", "1"],
+      ["pointsMultiplier", "Points multiplier", "multiplier", "1"],
+      ["requiredLevelCoefficient", "Reward per required map level", "coefficient"],
+      ["characterLevelCoefficient", "Reward per character level", "coefficient"],
+      ["elapsedSecondsCoefficient", "Reward per elapsed second", "coefficient"],
+      ["aliveMultiplier", "Alive reward multiplier", "multiplier"],
+      ["hitCreditCoefficient", "Reward per hit credit", "coefficient"],
+      ["pointsPerPlayerKill", "Points per player kill", "coefficient", "0"],
+      ["pointsPerHitCredit", "Points per hit credit", "coefficient", "0"],
+      ["eventDropMultiplier", "Event drop multiplier", "multiplier", "1"],
+      ["luckDropMultiplier", "Equipment luck drop multiplier", "multiplier", "1"],
+      ["levelExpConstant", "Level-up EXP constant", "amount", "100"],
+      ["levelExpSquaredCoefficient", "Level-up EXP per level squared", "amount", "20"],
+      ["levelCap", "Level cap", "level", "125"]
+    ]},
+    {"label": "Formula inputs for future rules", "fields": [
+      ["mapRow", "Map", "map"],
+      ["mapRequiredLevel", "Required map level", "level"],
+      ["difficulty", "Difficulty", "difficulty"],
+      ["outcome", "Outcome", "outcome"],
+      ["characterLevel", "Character level", "level"],
+      ["characterBotType", "Character bot type", "botType"],
+      ["previousGigas", "Starting Gigas balance", "amount"],
+      ["mobKills", "Mob kills", "word"],
+      ["breakablesDestroyed", "Breakables destroyed", "word"],
+      ["elapsedMs", "Elapsed milliseconds", "amount"],
+      ["alive", "Alive at result", "yesNo"],
+      ["hitCredit", "Hit credit", "word"],
+      ["playerKills", "Player kills", "word"],
+      ["partySize", "Active party size", "partySize"],
+      ["coinEligible", "Coin bonus eligible", "yesNo"],
+      ["equippedLuck", "Equipment luck", "word"],
+      ["event", "Active event name", "name"],
+      ["enemyDefinition", "Enemy definition", "enemy"],
+      ["spawnSlot", "Spawn slot", "word"],
+      ["dropSource", "Drop source", "source"],
+      ["hasFieldGun", "Field gun equipped", "yesNo"],
+      ["dropSequenceSeed", "Drop animation seed", "word"]
+    ]},
+    {"label": "Result packet placeholders", "fields": [
+      ["roomStatWord", "Room stat word (0x86)", "word"],
+      ["auxiliaryResultWord", "Auxiliary result word (0xa6)", "word"],
+      ["multiplayerAwardA", "Multiplayer award A (0xd6)", "signedWord"],
+      ["multiplayerAwardB", "Multiplayer award B (0xd8)", "signedWord"]
+    ]}
+  ],
+  "rewardFields": [
+    ["expBase", "Base EXP", "word"],
+    ["expPerKill", "EXP per mob kill", "word"],
+    ["gigasBase", "Base Gigas", "word"],
+    ["gigasPerKill", "Gigas per mob kill", "word"],
+    ["pointsBase", "Base points", "word"],
+    ["pointsPerKill", "Points per mob kill", "word"],
+    ["expMultiplier", "EXP multiplier", "multiplier"],
+    ["gigasMultiplier", "Gigas multiplier", "multiplier"],
+    ["pointsMultiplier", "Points multiplier", "multiplier"]
+  ],
+  "tables": [
+    {"key": "byMapRow", "label": "Map multiplier overrides", "match": ["map", "Map", "map"], "fields": [
+      ["expMultiplier", "EXP multiplier", "multiplier"],
+      ["gigasMultiplier", "Gigas multiplier", "multiplier"],
+      ["pointsMultiplier", "Points multiplier", "multiplier"]
+    ]},
+    {"key": "byDifficulty", "label": "Difficulty reward overrides", "match": ["difficulty", "Difficulty", "difficulty"], "rewards": true},
+    {"key": "byPartySize", "label": "Party size reward overrides", "match": ["partySize", "Party size", "partySize"], "rewards": true, "fields": [
+      ["partyExpPercent", "Party EXP (% of base EXP)", "percent"]
+    ]},
+    {"key": "byEvent", "label": "Event reward overrides", "match": ["event", "Event name", "name"], "rewards": true, "fields": [
+      ["dropMultiplier", "Drop multiplier", "multiplier"]
+    ]},
+    {"key": "dropPoolFilters", "label": "Weighted drop pool entries", "match": ["itemId", "Item ID", "amount"], "allowRepeat": true, "fields": [
+      ["weight", "Weight", "amount"],
+      ["botType", "Bot type", "botType"],
+      ["equipmentSlot", "Equipment slot", "name"],
+      ["minRequiredLevel", "Min. required level", "level"],
+      ["maxRequiredLevel", "Max. required level", "level"],
+      ["map", "Map", "map"],
+      ["difficulty", "Difficulty", "difficulty"],
+      ["source", "Drop source", "source"],
+      ["enemy", "Enemy definition", "enemy"],
+      ["outcome", "Outcome", "outcome"],
+      ["fieldGunEquipped", "Field gun equipped", "yesNo"]
+    ]}
+  ]
+}

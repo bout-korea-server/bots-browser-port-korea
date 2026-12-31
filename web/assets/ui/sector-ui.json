@@ -1,0 +1,1496 @@
+{
+  "ui_play_int_back.tga": {
+    "url": "/assets/ui/gameui--ui_play_int_back.png",
+    "width": 305,
+    "height": 57,
+    "source": "data/ui/gameui/ui_play_int_back.tga",
+    "sha256": "ca1831dfc84f62d71a688e52e5a46807cfea13be70dbcf4e9b66b51c7c1ac724",
+    "pixelsSha256": "8c3b7ed0f641ba16c8b11c0ee59dd708219a77eab9041fbc05b213b0beb72808",
+    "rect": [
+      10,
+      10,
+      315,
+      67
+    ]
+  },
+  "ui_play_int_life.tga": {
+    "url": "/assets/ui/gameui--ui_play_int_life.png",
+    "width": 232,
+    "height": 11,
+    "source": "data/ui/gameui/ui_play_int_life.tga",
+    "sha256": "47e6c395797a50c6b8e0b10a8cd1cc424f3ea0c3efa8239322f6fb1391dc53cf",
+    "pixelsSha256": "2f794a6e14fde5fa7810b338309c422c34b2fc00cd5d1291da3ea5a168085a3a",
+    "rect": [
+      73,
+      23,
+      305,
+      34
+    ]
+  },
+  "ui_play_int_life2.tga": {
+    "url": "/assets/ui/gameui--ui_play_int_life2.png",
+    "width": 232,
+    "height": 11,
+    "source": "data/ui/gameui/ui_play_int_life2.tga",
+    "sha256": "dbd2bde5d2c9cc5b52848f05a774d657ca9bdb7eef7a4cf4fb41e0e68edffab7",
+    "pixelsSha256": "db6c2e31d74e7d188d462b81e0215df0ae80ba674d1f61226e13cc4f9a51e390"
+  },
+  "ui_play_int_life3.tga": {
+    "url": "/assets/ui/gameui--ui_play_int_life3.png",
+    "width": 232,
+    "height": 11,
+    "source": "data/ui/gameui/ui_play_int_life3.tga",
+    "sha256": "6a27fc566d0b8440d334bebb01e551a30dc8e68fc8c2f033d89aa4be084b87ef",
+    "pixelsSha256": "3ad58e4de60ba433b6fbcd3b58c421342f108a5eb9add4c71136645cd5861313"
+  },
+  "ui_play_minitimer_frame.tga": {
+    "url": "/assets/ui/gameui--ui_play_minitimer_frame.png",
+    "width": 69,
+    "height": 25,
+    "source": "data/ui/gameui/ui_play_minitimer_frame.tga",
+    "sha256": "c5072f2a13a37ec8815a9305b444805782bdd0431dd8e5c1287a7f4419661ec5",
+    "pixelsSha256": "134d1eb3117b1e9ed0ec4fea9c23e3c49d38a0bf74db17d9ba88874729674f5c"
+  },
+  "ui_play_minitimer_font.tga": {
+    "url": "/assets/ui/gameui--ui_play_minitimer_font.png",
+    "width": 104,
+    "height": 14,
+    "source": "data/ui/gameui/ui_play_minitimer_font.tga",
+    "sha256": "be8b5cd3de2730be85c15e2b43338652f52e7fb31e866aecb8a201483455a380",
+    "pixelsSha256": "aa51773a1551d438531ec32dedcce28f1104e52ae48fe681ccc623d32325496e"
+  },
+  "ui_play_timer1.tga": {
+    "url": "/assets/ui/gameui--ui_play_timer1.png",
+    "width": 216,
+    "height": 32,
+    "source": "data/ui/gameui/ui_play_timer1.tga",
+    "sha256": "4c32f227612885141b08277579294ce21e89025d45e3e773b3adc3a824405d07",
+    "pixelsSha256": "3ec8c388d66ba60689b89b73696c7258ae5b96a56baba1876c92a19f9204e521",
+    "rect": [
+      292,
+      59,
+      215,
+      31
+    ]
+  },
+  "ui_play_timer2.tga": {
+    "url": "/assets/ui/gameui--ui_play_timer2.png",
+    "width": 216,
+    "height": 32,
+    "source": "data/ui/gameui/ui_play_timer2.tga",
+    "sha256": "e09b56602c263e95769cf8d8104ac3940209ea480c2d58bb7a0e29ec3493a553",
+    "pixelsSha256": "0248abef0a84ba1887c25e2b67bc2d4fd6f8a25b1745dc537144d3b5c733ce8d",
+    "rect": [
+      292,
+      59,
+      215,
+      31
+    ]
+  },
+  "ui_digit.tga": {
+    "url": "/assets/ui/gameui--ui_digit.png",
+    "width": 320,
+    "height": 64,
+    "source": "data/ui/gameui/ui_digit.tga",
+    "sha256": "e7dee57d97f37a205bf5a7d0f8bc7f0c5d68bc3f121d8ffb6074f79e755c3787",
+    "pixelsSha256": "208d221e879e082bb89541ed0a8503fc3e86a461e553fa9aba78812bfca9e383"
+  },
+  "ui_play_int_tg_trans.tga": {
+    "url": "/assets/ui/gameui--ui_play_int_tg_trans.png",
+    "width": 173,
+    "height": 6,
+    "source": "data/ui/gameui/ui_play_int_tg_trans.tga",
+    "sha256": "d7c5d25b87680a5a8a71310ec375f78ada3f6da925d287f7d70fe187acbb8951",
+    "pixelsSha256": "c4d3a575470a833ede6dab1778ff8c1b817ba9b45c86af3a28c6f318da1b56f8",
+    "rect": [
+      69,
+      40,
+      242,
+      46
+    ]
+  },
+  "ui_play_int_tg_trans1.tga": {
+    "url": "/assets/ui/gameui--ui_play_int_tg_trans1.png",
+    "width": 173,
+    "height": 6,
+    "source": "data/ui/gameui/ui_play_int_tg_trans1.tga",
+    "sha256": "a23ffa170caf8a5c6daab1c4ed22eb7ded01f0f99f0a498eb087d79b99c96ef0",
+    "pixelsSha256": "a03a46ba1baef9489958a010ca013f9b8cd131ba199c50eb027a54ec498cadd3"
+  },
+  "ui_trans.tga": {
+    "url": "/assets/ui/gameui--ui_trans.png",
+    "width": 42,
+    "height": 42,
+    "source": "data/ui/gameui/ui_trans.tga",
+    "sha256": "eded4af4a51f2eb741b059f553db741b40f8e1a06b3ce02647687710e64ce9c1",
+    "pixelsSha256": "fbbfa6c0d5afd3383a255dd0a6e22210842a6b0ccf3ce2ddcf230247ddc0da65"
+  },
+  "ui_trans_bar.tga": {
+    "url": "/assets/ui/gameui--ui_trans_bar.png",
+    "width": 32,
+    "height": 42,
+    "source": "data/ui/gameui/ui_trans_bar.tga",
+    "sha256": "5fb7c3a0b518bf67667bc4753a492daafa790bfd2fa78a6c18fed015b9ef258d",
+    "pixelsSha256": "4cccd1024ef18511850aaecf63383bf7a1359702128158d1b27c9c9508b13c87"
+  },
+  "ui_play_fieldpack_msg_rebirth_01.tga": {
+    "url": "/assets/ui/gameui--ui_play_fieldpack_msg_rebirth_01.png",
+    "width": 428,
+    "height": 206,
+    "source": "data/ui/gameui/ui_play_fieldpack_msg_rebirth_01.tga",
+    "sha256": "57b790b10879e426ddb956760dcd4e035663dc9d5be7e06611d7ffcd79666c49",
+    "pixelsSha256": "48239d0c921dcd950db7a47b6b910d57f2626f3f5613065c2f9ccc39cf9a2666"
+  },
+  "ui_play_fieldpack_msg_rebirth_02.tga": {
+    "url": "/assets/ui/gameui--ui_play_fieldpack_msg_rebirth_02.png",
+    "width": 428,
+    "height": 206,
+    "source": "data/ui/gameui/ui_play_fieldpack_msg_rebirth_02.tga",
+    "sha256": "17c1046ccbbae940432a3c04c9a04ba5b6e5b4775f0cb3a4b24be8d5a63f2682",
+    "pixelsSha256": "b5c28b5f3b0aa21ff451a84bac2e1709d77b83167d8b83399c1c7fc165c26e53"
+  },
+  "ui_play_fieldpack_msg_rebirth_cnt.tga": {
+    "url": "/assets/ui/gameui--ui_play_fieldpack_msg_rebirth_cnt.png",
+    "width": 360,
+    "height": 80,
+    "source": "data/ui/gameui/ui_play_fieldpack_msg_rebirth_cnt.tga",
+    "sha256": "393af9c192383c435a4bc382c83fd8420e836e12c4f5f21451407866ece8f445",
+    "pixelsSha256": "0c56050ac5c380f1b531f373ef9bfb00922b07cfa99053d5004422c094547ba2"
+  },
+  "ui_play_name_user_plate.dds": {
+    "url": "/assets/ui/gameui--ui_play_name_user_plate.png",
+    "width": 92,
+    "height": 20,
+    "source": "data/ui/gameui/ui_play_name_user_plate.dds",
+    "sha256": "3f91bb07302ab55a685a8701a4c08ae80b38359ea4994d0243aaa243ad30bcf5",
+    "pixelsSha256": "f2a43d61ec1eb1d37ef69106ddbe19aaa933000ee0eaf2d7900bcd8d8ea063f6"
+  },
+  "ui_play_name_user_gauge1.tga": {
+    "url": "/assets/ui/gameui--ui_play_name_user_gauge1.png",
+    "width": 85,
+    "height": 15,
+    "source": "data/ui/gameui/ui_play_name_user_gauge1.tga",
+    "sha256": "ff08f06866907f6e1ac2bc65624ba3772161a3b62fdd8a794fdfaef16f525c62",
+    "pixelsSha256": "54b7745b0c9918858c56fb8c18be650057083987eb5d6a9b843f3e4f839d1bff"
+  },
+  "ui_play_name_user_gauge2.tga": {
+    "url": "/assets/ui/gameui--ui_play_name_user_gauge2.png",
+    "width": 85,
+    "height": 15,
+    "source": "data/ui/gameui/ui_play_name_user_gauge2.tga",
+    "sha256": "0b63e27f6bccf346275df5e629fdb7283f69b6adc7db58edb8c296961c33efac",
+    "pixelsSha256": "c9ce3f470b258883397849b4bff1cb62625cd84ddce0d768da1c9b1b1f163f14"
+  },
+  "ui_play_name_user_gauge3.tga": {
+    "url": "/assets/ui/gameui--ui_play_name_user_gauge3.png",
+    "width": 85,
+    "height": 15,
+    "source": "data/ui/gameui/ui_play_name_user_gauge3.tga",
+    "sha256": "cfb56dce58db2857035e86a71ae44c8a471eb6cf916e4a1273dda6f374a6d65b",
+    "pixelsSha256": "749619f7f6274ee6849c2f110d3f9ed2a3935ddcc2e45bf28212c5ed4e8729d2"
+  },
+  "ui_play_name_disabled.tga": {
+    "url": "/assets/ui/gameui--ui_play_name_disabled.png",
+    "width": 85,
+    "height": 15,
+    "source": "data/ui/gameui/ui_play_name_disabled.tga",
+    "sha256": "c10e4effc86cdb3bbd139b94ac79f2e84fcc623851385f0b5c4a340ee57219d2",
+    "pixelsSha256": "bbabf0971b8e6f4a78befbab112cd6065caa6f0528ead0fc6fb5504001a6e037"
+  },
+  "ui_play_name_mob_disabled.tga": {
+    "url": "/assets/ui/gameui--ui_play_name_mob_disabled.png",
+    "width": 85,
+    "height": 15,
+    "source": "data/ui/gameui/ui_play_name_mob_disabled.tga",
+    "sha256": "4f1f6ef9fe0ff34344d240b3f26f356cccc453405f70f06c9c72474911213ba3",
+    "pixelsSha256": "3813b9a433082aa30eed120da0ca21bb1729589caecc43fe029742b38b0acec4"
+  },
+  "ui_play_name_cap_redblue.dds": {
+    "url": "/assets/ui/gameui--ui_play_name_cap_redblue.png",
+    "width": 120,
+    "height": 40,
+    "source": "data/ui/gameui/ui_play_name_cap_redblue.dds",
+    "sha256": "3afdc13c6495975af33818aa42a358ed2157126e0c120cf233416ecb205fc95f",
+    "pixelsSha256": "29a40fc5615f1acffc022b72cbddf251e973ad70d421528236265a0398229a4b"
+  },
+  "ui_play_name_cap_bluered.dds": {
+    "url": "/assets/ui/gameui--ui_play_name_cap_bluered.png",
+    "width": 120,
+    "height": 40,
+    "source": "data/ui/gameui/ui_play_name_cap_bluered.dds",
+    "sha256": "3157f0841093dbbb8e8fcac2334ea06738ed31c7c724cb4965d983de0dfd2c6f",
+    "pixelsSha256": "ad11720e9aa1f7820a9b3ccc344af1f47a5400ca5605041877f07a27e78732eb"
+  },
+  "ui_play_name_cap_scale.dds": {
+    "url": "/assets/ui/gameui--ui_play_name_cap_scale.png",
+    "width": 12,
+    "height": 36,
+    "source": "data/ui/gameui/ui_play_name_cap_scale.dds",
+    "sha256": "a97e2a7e0f8c78fcd6f644e7991212c6c9b4396bdadba0d6e9cf32563c729d05",
+    "pixelsSha256": "0ea9023c70bbcf7165cf5e92728a860a76dad7c818679725bf48c66d0c27ccf2"
+  },
+  "ui_play_int_rs_blue_n.tga": {
+    "url": "/assets/ui/gameui--ui_play_int_rs_blue_n.png",
+    "width": 32,
+    "height": 32,
+    "source": "data/ui/gameui/ui_play_int_rs_blue_n.tga",
+    "sha256": "f82b2a9ce71648c9b6472db0621afe4b7ba0dec9bbf1116ea5b0c683fc8f3399",
+    "pixelsSha256": "deac9935ac179ae876d6ee499bfd51c071712e2d46d76c68203fce207bcd6b4b"
+  },
+  "ui_play_int_rs_blue_r.tga": {
+    "url": "/assets/ui/gameui--ui_play_int_rs_blue_r.png",
+    "width": 32,
+    "height": 32,
+    "source": "data/ui/gameui/ui_play_int_rs_blue_r.tga",
+    "sha256": "6a7be5331205d670cf0c199fb019a470ae5e19d357e1eeae4b23bcb3acab3ce0",
+    "pixelsSha256": "dbb9a514a2d55a991aab6d1dce6ae2a541d8180afcc1057eb1965f65e9b30216"
+  },
+  "ui_play_int_rs_blue_b.tga": {
+    "url": "/assets/ui/gameui--ui_play_int_rs_blue_b.png",
+    "width": 32,
+    "height": 32,
+    "source": "data/ui/gameui/ui_play_int_rs_blue_b.tga",
+    "sha256": "f4cd14f09076e95558b71d9c806ad945673df556df8929597b1bbd2c63129cc3",
+    "pixelsSha256": "bd6d192e2031edd96e173e4920cd794b667488374f2c28b52e3675a38f6696c8"
+  },
+  "ui_play_int_rs_flash_n.tga": {
+    "url": "/assets/ui/gameui--ui_play_int_rs_flash_n.png",
+    "width": 32,
+    "height": 32,
+    "source": "data/ui/gameui/ui_play_int_rs_flash_n.tga",
+    "sha256": "9857025dd10f87fc5f5675ddf1ec83cb0b470a213f1cacbf76dad9c8704baf52",
+    "pixelsSha256": "2712b929ddd630b18080f0cf0974b842d12e3dc2bfb8845827c3010b2583ecbe"
+  },
+  "ui_play_int_rs_flash_r.tga": {
+    "url": "/assets/ui/gameui--ui_play_int_rs_flash_r.png",
+    "width": 32,
+    "height": 32,
+    "source": "data/ui/gameui/ui_play_int_rs_flash_r.tga",
+    "sha256": "a3a5d8fe3a11e8d9495358333ab37a2185d5b0e4ec8ddec017e1b5570bcb15df",
+    "pixelsSha256": "0a3bc531c3dc8ac3c593c74d97fa8b749aba9b062637cc6ac3d60a9783503af3"
+  },
+  "ui_play_int_rs_flash_b.tga": {
+    "url": "/assets/ui/gameui--ui_play_int_rs_flash_b.png",
+    "width": 32,
+    "height": 32,
+    "source": "data/ui/gameui/ui_play_int_rs_flash_b.tga",
+    "sha256": "de104febf08e862a00087c622ebd8d70014310a15c2edfe1f5eb03f6107eaa7c",
+    "pixelsSha256": "1789f2d337c1ca2ef93d49eca81f2059887a2370b47745d0298568bc9f4a6079"
+  },
+  "ui_play_name_lvtag.dds": {
+    "url": "/assets/ui/gameui--ui_play_name_lvtag.png",
+    "width": 24,
+    "height": 16,
+    "source": "data/ui/gameui/ui_play_name_lvtag.dds",
+    "sha256": "c29891ce679925ae027733da3d2d955960933f29b323c4882f0c51191489f8d0",
+    "pixelsSha256": "423d549cf8ee0d86965c52e19cfe8c6ed398d5c627f181d9ba40b0648c27bef9"
+  },
+  "ui_play_minidigit.dds": {
+    "url": "/assets/ui/gameui--ui_play_minidigit.png",
+    "width": 120,
+    "height": 24,
+    "source": "data/ui/gameui/ui_play_minidigit.dds",
+    "sha256": "d1ee9f1f7f21b2d159675a760aec2b6ebb107f39e8b1db82bc61efb97d9ae280",
+    "pixelsSha256": "25364743b273b895203e626b309adbeeab6e7b11d035d1ae88f5f28e8c180625"
+  },
+  "ui_play_luckybanner.dds": {
+    "url": "/assets/ui/gameui--ui_play_luckybanner.png",
+    "width": 156,
+    "height": 96,
+    "source": "data/ui/gameui/ui_play_luckybanner.dds",
+    "sha256": "738d332c50ce7b741663145c9c380d0f5201b32989edad20eaf4c47525badc68",
+    "pixelsSha256": "73f5cdcbdcb9f2f76ff41a6c8a761e18aa6a541c9d00dc66e0f524e12d0f2fe2"
+  },
+  "ui_play_name_mob_plate.dds": {
+    "url": "/assets/ui/gameui--ui_play_name_mob_plate.png",
+    "width": 92,
+    "height": 20,
+    "source": "data/ui/gameui/ui_play_name_mob_plate.dds",
+    "sha256": "198ada1856fb54441ed1e314baa4689d285b67d2076b6946e8303b73f674f2e3",
+    "pixelsSha256": "e87d2ee9abb4c84d8a67487a28a66c3757db767de463d7fdaae33d959bf86ff5"
+  },
+  "ui_play_name_mob_plate_boss.dds": {
+    "url": "/assets/ui/gameui--ui_play_name_mob_plate_boss.png",
+    "width": 92,
+    "height": 20,
+    "source": "data/ui/gameui/ui_play_name_mob_plate_boss.dds",
+    "sha256": "0f0559287e199475015a4108f838a19574817c07889e1e1d2d25dd214db290f2",
+    "pixelsSha256": "a3e4f3578e658a1ae7b7378e8ca6a90ce084f8664486522f6f86a0e808533213"
+  },
+  "ui_play_name_mob_gauge1.tga": {
+    "url": "/assets/ui/gameui--ui_play_name_mob_gauge1.png",
+    "width": 85,
+    "height": 15,
+    "source": "data/ui/gameui/ui_play_name_mob_gauge1.tga",
+    "sha256": "de5b6f03af064fa9fa2a39b173503d8aaa0c8005b7bd20191fddf582feedfd04",
+    "pixelsSha256": "03723932250dc485e4ca038aed35a67c5b6a67c9a69cb081b6299b9d2e94f950"
+  },
+  "ui_play_name_mob_gauge2.tga": {
+    "url": "/assets/ui/gameui--ui_play_name_mob_gauge2.png",
+    "width": 85,
+    "height": 15,
+    "source": "data/ui/gameui/ui_play_name_mob_gauge2.tga",
+    "sha256": "55f8774c04b6a09511afdcf59c193bf9eb59ca193354cfef82d26037257772a3",
+    "pixelsSha256": "76a6bc238a04816eb93366548ab230840e3f265d4f45daf41576be9ecce86df4"
+  },
+  "ui_play_name_mob_gauge3.tga": {
+    "url": "/assets/ui/gameui--ui_play_name_mob_gauge3.png",
+    "width": 85,
+    "height": 15,
+    "source": "data/ui/gameui/ui_play_name_mob_gauge3.tga",
+    "sha256": "e0777d898c09af8b01ede055a385d0093c5a9a622fb4e9556cbf2e99046ac882",
+    "pixelsSha256": "c0349fabfa35da54d55df10313de836daa7da972c5864e2e9736c878f6b92f59"
+  },
+  "ui_play_damfont1.tga": {
+    "url": "/assets/ui/gameui--ui_play_damfont1.png",
+    "width": 200,
+    "height": 23,
+    "source": "data/ui/gameui/ui_play_damfont1.tga",
+    "sha256": "a212fffa2240da10dc49608bc5649cddc1e0f8fd88dde6dbc3e3cca254bb3375",
+    "pixelsSha256": "d370db50abfe1717c25e460d5036e8d50d052e0fd52d1c5c25180baaa0ba8168"
+  },
+  "ui_play_damfont2.tga": {
+    "url": "/assets/ui/gameui--ui_play_damfont2.png",
+    "width": 200,
+    "height": 23,
+    "source": "data/ui/gameui/ui_play_damfont2.tga",
+    "sha256": "6079d180b2eb39a55ef82f08d248616c81f9cba45a01421b92ab1f9e74a79be1",
+    "pixelsSha256": "a4329248d9df56c707f52b63a457add2ead4a8a18e6c867b1d62eecabe609720"
+  },
+  "ui_play_damfont3.tga": {
+    "url": "/assets/ui/gameui--ui_play_damfont3.png",
+    "width": 200,
+    "height": 23,
+    "source": "data/ui/gameui/ui_play_damfont3.tga",
+    "sha256": "9854aa28f80ccd40dbb9b981e93ba6dafc651d9dbbcb92c8fc5b241da7487d6d",
+    "pixelsSha256": "0edf5a800e8b8e4e05c549f94e80967690b3c0fc384090715d78b6c3d8a130ee"
+  },
+  "ui_play_text_go0.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_go0.png",
+    "width": 183,
+    "height": 59,
+    "source": "data/ui/gameui/ui_play_text_go0.tga",
+    "sha256": "27c19c888c65a3b75e963c4645c6f63a3665a375c28d9506263a1f7ea689b0a5",
+    "pixelsSha256": "edde4a6f2d41a06328b3056f2903ef3eea37e7c460f22a3d88668def5c100dc8",
+    "rect": [
+      612,
+      56,
+      794,
+      114
+    ]
+  },
+  "ui_play_text_go1.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_go1.png",
+    "width": 183,
+    "height": 59,
+    "source": "data/ui/gameui/ui_play_text_go1.tga",
+    "sha256": "ae9f8d748e79ece0035a4c6d338e48a1afc5bd137cc6900ddf60a50260355b94",
+    "pixelsSha256": "4779a52b04bc113f553b9c949af9ed4af936eb49112d037d10242dedce79b465",
+    "rect": [
+      612,
+      56,
+      794,
+      114
+    ]
+  },
+  "ui_play_text_go2.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_go2.png",
+    "width": 183,
+    "height": 59,
+    "source": "data/ui/gameui/ui_play_text_go2.tga",
+    "sha256": "7eaf9b39c0865526ad4314b611ab6905a5b652a96fdb1451c81d613f9c0d268e",
+    "pixelsSha256": "289a868c66058fe077e3de20462dc4fd00a8661cc6375b8e81ed3a40877a043c",
+    "rect": [
+      612,
+      56,
+      794,
+      114
+    ]
+  },
+  "ui_play_text_go3.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_go3.png",
+    "width": 183,
+    "height": 59,
+    "source": "data/ui/gameui/ui_play_text_go3.tga",
+    "sha256": "330be15b2719a53249824a27fb33fee14ec627de20197d36cd42576e1aa2ce6d",
+    "pixelsSha256": "e0cdcb133c9972fc76c7f63f1d8e5ca1f6d0b7e4ffd52bde83580e1fab4dcb50",
+    "rect": [
+      612,
+      56,
+      794,
+      114
+    ]
+  },
+  "ui_play_text_go4.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_go4.png",
+    "width": 183,
+    "height": 59,
+    "source": "data/ui/gameui/ui_play_text_go4.tga",
+    "sha256": "1e2f8359c89b2c00a149e13c1406ef36ddbc798456d7d0e9d2a41c9ff4222a24",
+    "pixelsSha256": "8472aecdda82ba2ffda6e914f38d7280ec655aa7511b0aa633dd7b02b038f446",
+    "rect": [
+      612,
+      56,
+      794,
+      114
+    ]
+  },
+  "ui_play_text_go5.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_go5.png",
+    "width": 183,
+    "height": 59,
+    "source": "data/ui/gameui/ui_play_text_go5.tga",
+    "sha256": "92d7aedf4707bf3dea6e11fc6b4e98314411858cee014648d31f399b9828b856",
+    "pixelsSha256": "93dd308a7146df31d9cd5b530a28a291fcb617aaeb9507635209e95c89432cec",
+    "rect": [
+      612,
+      56,
+      794,
+      114
+    ]
+  },
+  "ui_play_text_go6.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_go6.png",
+    "width": 183,
+    "height": 59,
+    "source": "data/ui/gameui/ui_play_text_go6.tga",
+    "sha256": "d01f87e668ab2ab8e8a83a939c589aa71c455dc0525737a193aa08a13ae4ba06",
+    "pixelsSha256": "e2e00d8940c876c5da51bfd4404a40902d1904435cd382d727afdc49c0a67171",
+    "rect": [
+      612,
+      56,
+      794,
+      114
+    ]
+  },
+  "ui_play_text_go7.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_go7.png",
+    "width": 183,
+    "height": 59,
+    "source": "data/ui/gameui/ui_play_text_go7.tga",
+    "sha256": "b4acd0f8b4d24b8696f1bf63133fdc750cddab3ec8883bcdf3ec8d2335dc1e03",
+    "pixelsSha256": "8fdeb74e1727b057dce1340b32b6d48fae151c7793624a83e1a40bef3568e2b7",
+    "rect": [
+      612,
+      56,
+      794,
+      114
+    ]
+  },
+  "ui_text_battery.tga": {
+    "url": "/assets/ui/text--ui_text_battery.png",
+    "width": 75,
+    "height": 48,
+    "source": "data/ui/text/ui_text_battery.tga",
+    "sha256": "af8ab812dc855887c428403be9152a1045333501643a7d0aa2f6b0a1025de067",
+    "pixelsSha256": "22ecb1f870d9427208d7c4d8de5c12d1ec01273d536916a86e9c8dd683512735"
+  },
+  "ui_text_col.tga": {
+    "url": "/assets/ui/text--ui_text_col.png",
+    "width": 61,
+    "height": 25,
+    "source": "data/ui/text/ui_text_col.tga",
+    "sha256": "c38d4cbf0ac30264b8b20a096247b755125030f806f7273ae49252aa4c5180f0",
+    "pixelsSha256": "3f19692a8034e2870114deac1bb9b2289db321ce1a53d2986538bfd958e566a4"
+  },
+  "ui_text_counter.tga": {
+    "url": "/assets/ui/text--ui_text_counter.png",
+    "width": 110,
+    "height": 22,
+    "source": "data/ui/text/ui_text_counter.tga",
+    "sha256": "8d74848db97266aa8894fe7e2599afa013b66f51524bdcbf44870497beada1e0",
+    "pixelsSha256": "d490618081e3a90bb474d716adbf90e2945053e15d17531f409565474db445db"
+  },
+  "ui_text_crthit.tga": {
+    "url": "/assets/ui/text--ui_text_crthit.png",
+    "width": 110,
+    "height": 22,
+    "source": "data/ui/text/ui_text_crthit.tga",
+    "sha256": "5ad13c15eb828fa3ac07269be575c81621d2169a1508fdfdba43969a0b55c67a",
+    "pixelsSha256": "04cc10cda8f4f6ad81a62172adb7c9c64c2ca0886ed4e7f1ccbb56125b2de03b"
+  },
+  "ui_text_hpup.tga": {
+    "url": "/assets/ui/text--ui_text_hpup.png",
+    "width": 102,
+    "height": 24,
+    "source": "data/ui/text/ui_text_hpup.tga",
+    "sha256": "143676cf60304c13b25437d86569c7779a4bee13e7e6563964661b764c37c741",
+    "pixelsSha256": "714b70a96fc9b671929065738ee896d1b15f371184fc2592c08b687e21ab0031"
+  },
+  "ui_text_miss.tga": {
+    "url": "/assets/ui/text--ui_text_miss.png",
+    "width": 71,
+    "height": 22,
+    "source": "data/ui/text/ui_text_miss.tga",
+    "sha256": "fc392602d826ef52ccd05621dd0de7dee041e6e0d1d6fa1c1d07734abe4414b5",
+    "pixelsSha256": "6c42e441530c2476449ac9779125b901a0d7736c90b49195dbf918d0edd83d57"
+  },
+  "ui_text_nobul.tga": {
+    "url": "/assets/ui/text--ui_text_nobul.png",
+    "width": 101,
+    "height": 52,
+    "source": "data/ui/text/ui_text_nobul.tga",
+    "sha256": "77fecf36583851fbefbdbc3c04b8dc79992ff1e8f51c00648d59c56848a2fc20",
+    "pixelsSha256": "0815906fb0882338c8ca5cb4d2f1f79fcc7e1ae34520d042498287024fdb3fd2"
+  },
+  "ui_text_rebirth.tga": {
+    "url": "/assets/ui/text--ui_text_rebirth.png",
+    "width": 150,
+    "height": 33,
+    "source": "data/ui/text/ui_text_rebirth.tga",
+    "sha256": "d699cf39251d028c07a20c5bda53cf958b1f27631d039d72bdcccfe80f8ae5f2",
+    "pixelsSha256": "89498407eac8ac6730ee7f98f6ac85af01b3015c21c950ab37d22c2431966483"
+  },
+  "ui_text_shell.tga": {
+    "url": "/assets/ui/text--ui_text_shell.png",
+    "width": 126,
+    "height": 25,
+    "source": "data/ui/text/ui_text_shell.tga",
+    "sha256": "0f5324fcb3ef42a7e848385bad2b0a7d550b2bee22fae03680e8b24a950e2e3f",
+    "pixelsSha256": "e5a749cd6c3df5888527b1c29339b6f34958cbff95416a0633ae14a71e2cc0e7"
+  },
+  "ui_text_strans.tga": {
+    "url": "/assets/ui/text--ui_text_strans.png",
+    "width": 92,
+    "height": 48,
+    "source": "data/ui/text/ui_text_strans.tga",
+    "sha256": "209ab159566123db999b84d5ad1055d71134976f1f2fcd0fe5794db01688ce89",
+    "pixelsSha256": "a6b1decc95f19fb9d96c0ef07dbcd786d908e9c72fe70f42aca570665989b629"
+  },
+  "ui_text_gcrush.tga": {
+    "url": "/assets/ui/text--ui_text_gcrush.png",
+    "width": 91,
+    "height": 46,
+    "source": "data/ui/text/ui_text_gcrush.tga",
+    "sha256": "266f8367c7b578d354a649bcddd6f82086c8e453bcae914c6477fc7edb5e1490",
+    "pixelsSha256": "1dacf9857b534055184296b7e0721c38851a5ac7120b005835d238bc396c4864"
+  },
+  "ui_play_text_death_01.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_death_01.png",
+    "width": 704,
+    "height": 480,
+    "source": "data/ui/gameui/ui_play_text_death_01.tga",
+    "sha256": "47fefd9d562e484336ff575538cc652f864015a1b2abdf5ca719506b332d76b0",
+    "pixelsSha256": "3d26c2880402c12c09e669677624bb659d71dba8e0b9be4566f522fec525b556"
+  },
+  "ui_play_text_death_02.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_death_02.png",
+    "width": 524,
+    "height": 288,
+    "source": "data/ui/gameui/ui_play_text_death_02.tga",
+    "sha256": "cf7d9dc98d54e99515f5ead7bde7478aef93f4f620e321c016d9ed2b4f8801f3",
+    "pixelsSha256": "d20f3ab128c8ba1228216e94cb7bf7fb05f58ac57652bc90ed70d41ba7a3f443"
+  },
+  "ui_play_text_death_03.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_death_03.png",
+    "width": 432,
+    "height": 184,
+    "source": "data/ui/gameui/ui_play_text_death_03.tga",
+    "sha256": "b1e135b944149ad6113e376da5e4cab44f09c02f2e0b30523eb877bbdc9d42dd",
+    "pixelsSha256": "de1dd72dab6cb885d1f581333a7de3a1b2fc74b06ab5354dd31f9b09e944caaa"
+  },
+  "ui_play_text_death_04.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_death_04.png",
+    "width": 384,
+    "height": 136,
+    "source": "data/ui/gameui/ui_play_text_death_04.tga",
+    "sha256": "0b3859b6905bbaf9cd656035ef5cd2b715930f43c08911b6e43af5b7958aa22b",
+    "pixelsSha256": "612d437368fbca091e8e649c025e31366f820ba77c4391b85daffdce401199c5"
+  },
+  "ui_play_text_death_05.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_death_05.png",
+    "width": 360,
+    "height": 108,
+    "source": "data/ui/gameui/ui_play_text_death_05.tga",
+    "sha256": "43691ee8c8e381f003fbaccfc0c7a0cbdb7aa35fc6990d7278061a7890f344fc",
+    "pixelsSha256": "04cb38a07f5172098cc23f4691a04882d7dfe5446575ca9a528d7bec969f22d4"
+  },
+  "ui_play_text_death_06.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_death_06.png",
+    "width": 348,
+    "height": 96,
+    "source": "data/ui/gameui/ui_play_text_death_06.tga",
+    "sha256": "db158666d09148bb93a1579f596a20a6c64963698a654da57553808424456e62",
+    "pixelsSha256": "4ffd2e2d4eaf29a2a3e6beb83bd29ba3168522a5a6d481514f81dc9be33a6c41"
+  },
+  "ui_play_text_death_07.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_death_07.png",
+    "width": 336,
+    "height": 84,
+    "source": "data/ui/gameui/ui_play_text_death_07.tga",
+    "sha256": "0e859bea909255dab481cbc474f39854243ad68afcba5ffa24722967a4b281f3",
+    "pixelsSha256": "6b52853340f76157bacff078db9d607e59d1a18f4b6a35b99510ebda164ae9ff"
+  },
+  "ui_play_text_win_01.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_win_01.png",
+    "width": 388,
+    "height": 388,
+    "source": "data/ui/gameui/ui_play_text_win_01.tga",
+    "sha256": "4270add5fd62e1a1b53d4481d44eb79bb8659022e91a4d98c610221a19044b7c",
+    "pixelsSha256": "e3df1b3a1a6bedd2423f29230c79db731106c4806a75c2e2cfe67769607c0c14"
+  },
+  "ui_play_text_win_02.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_win_02.png",
+    "width": 388,
+    "height": 264,
+    "source": "data/ui/gameui/ui_play_text_win_02.tga",
+    "sha256": "4f1e4e9ac5bbca2a786c874017cf9a6b9ebec39fa65eee3d29d726738e96c12f",
+    "pixelsSha256": "a8644285f2fadd4858855853bf888bf52bb3729323ed5db463869090cb135f29"
+  },
+  "ui_play_text_win_03.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_win_03.png",
+    "width": 388,
+    "height": 204,
+    "source": "data/ui/gameui/ui_play_text_win_03.tga",
+    "sha256": "74a4e12551730fa679ad2baee94142a69d52f3790ed489fa901302fa3fb129b8",
+    "pixelsSha256": "7714195c1f182ddddb4e21a4777f551a739dc6d49f19a7ce8645adf106f0301f"
+  },
+  "ui_play_text_win_04.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_win_04.png",
+    "width": 388,
+    "height": 172,
+    "source": "data/ui/gameui/ui_play_text_win_04.tga",
+    "sha256": "48f5432d56d6c81e52b8df345dbc51eba1ea6d9c78e89583fb57fef9d0031247",
+    "pixelsSha256": "04ec1902da2c0b9548e4be5c65464a67c8145be96e5dbc5e8379e9805d54ddf6"
+  },
+  "ui_play_text_win_05.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_win_05.png",
+    "width": 388,
+    "height": 156,
+    "source": "data/ui/gameui/ui_play_text_win_05.tga",
+    "sha256": "ce15e008c1f6f0998f4e9c8b7ffb70397a7d74cec2a174fe244a1391eb41fec3",
+    "pixelsSha256": "c4eb320978003f4fdc5ce585c5912a90df7107d1480b614c58a1372d31222db6"
+  },
+  "ui_play_text_win_06.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_win_06.png",
+    "width": 388,
+    "height": 148,
+    "source": "data/ui/gameui/ui_play_text_win_06.tga",
+    "sha256": "403035c34089a6b014aee608b5d459730d06627316e20c9e94cd19e711eee171",
+    "pixelsSha256": "1a58dba2d2570b06a9e4b4686099c3bd38371bf342886577cbec6480d5bcbc7d"
+  },
+  "ui_play_text_win_07.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_win_07.png",
+    "width": 388,
+    "height": 144,
+    "source": "data/ui/gameui/ui_play_text_win_07.tga",
+    "sha256": "0a6027dcba82184e18b5d79108b4cda1fcc8a6d2c95a98fdfa1e1e462bea7ce1",
+    "pixelsSha256": "e1225c0376f81ef99d993771c7e7e1ee5d4a98b873c47d250417897b7f667b0e"
+  },
+  "ui_play_text_win_08.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_win_08.png",
+    "width": 388,
+    "height": 144,
+    "source": "data/ui/gameui/ui_play_text_win_08.tga",
+    "sha256": "5d1a9456df7a09c94f9f260c5ab275c77f5dd0dc7e2b3c7ed51b4305e59c5039",
+    "pixelsSha256": "7a684b22d84848ceb1fa426913d323fbe5eaecf8cd9768ab0d719c7652855d2b"
+  },
+  "ui_play_text_lose_01.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_lose_01.png",
+    "width": 388,
+    "height": 192,
+    "source": "data/ui/gameui/ui_play_text_lose_01.tga",
+    "sha256": "981fc934dbf512bc774a063fa0063ff9f3e59656e9cf16e8d5125123682ade6f",
+    "pixelsSha256": "738d907ab42556ac2c3b41e76e9cfeb4ce8d4bddf71fe2a031488ad0cf2bf006"
+  },
+  "ui_play_text_lose_02.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_lose_02.png",
+    "width": 336,
+    "height": 140,
+    "source": "data/ui/gameui/ui_play_text_lose_02.tga",
+    "sha256": "db3321ffea95fee4c5e681698b6b5c63eff428a29f93ea778654b03637f53d2f",
+    "pixelsSha256": "4ff942fda767628a22a6da8e7786e113e71694d2c6defffde3b9045b3b775151"
+  },
+  "ui_play_text_lose_03.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_lose_03.png",
+    "width": 304,
+    "height": 108,
+    "source": "data/ui/gameui/ui_play_text_lose_03.tga",
+    "sha256": "d241776cfff8d964353e12d65155d2485029b5a98757c3c746c22dd8e6c7736d",
+    "pixelsSha256": "5a4497987a5e0c40c308ff92303d98bb464927df30fe9b8bee56811193a649cb"
+  },
+  "ui_play_text_lose_04.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_lose_04.png",
+    "width": 292,
+    "height": 100,
+    "source": "data/ui/gameui/ui_play_text_lose_04.tga",
+    "sha256": "f50c3ff5d3bab6385ee53d6ccad2db199974a4f8191893f837c2e9e977fe5136",
+    "pixelsSha256": "b00fd661eff8242cf8b3aa88bdac9b40bfce9d8a266d9ae72fb2b06190cbb684"
+  },
+  "ui_play_text_lose_05.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_lose_05.png",
+    "width": 288,
+    "height": 92,
+    "source": "data/ui/gameui/ui_play_text_lose_05.tga",
+    "sha256": "4f619e18f305a372095113c8f3bd2cd825b0e76ed14dd0933e9adc4eb114aa50",
+    "pixelsSha256": "949432e07de76a8a4a285959b9426453afb197b7fbfd468edf32fbe6f6508f64"
+  },
+  "ui_play_text_lose_06.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_lose_06.png",
+    "width": 280,
+    "height": 84,
+    "source": "data/ui/gameui/ui_play_text_lose_06.tga",
+    "sha256": "a3bb54b9b541f78f1f472a7e7cc3aee49faec1ad7108f8ecb88f8f7a87f2d0f7",
+    "pixelsSha256": "17a4cf571977c279f8274ccfe9f054bd2fa403ccfd3cc392973dbaa14e857c41"
+  },
+  "ui_play_text_sc_01.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_sc_01.png",
+    "width": 696,
+    "height": 308,
+    "source": "data/ui/gameui/ui_play_text_sc_01.tga",
+    "sha256": "62a5fa208e59f8186f8cb6546393f5b8f507eaf2c333eff024c16195a8c962ac",
+    "pixelsSha256": "d0ec4eb2b44010e320b6a6dd12be1ed60ef0c4bc3771595f7d81c337abaf221e"
+  },
+  "ui_play_text_sc_02.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_sc_02.png",
+    "width": 696,
+    "height": 208,
+    "source": "data/ui/gameui/ui_play_text_sc_02.tga",
+    "sha256": "f1c367edfef33ff28bff33dbc7385754eee82da1db24418f752061572a4338f7",
+    "pixelsSha256": "4c624c7b0851a46d75d27a0b946049244d5fff917fd728e7b74929642067d22a"
+  },
+  "ui_play_text_sc_03.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_sc_03.png",
+    "width": 696,
+    "height": 156,
+    "source": "data/ui/gameui/ui_play_text_sc_03.tga",
+    "sha256": "e190a414d14479588dc69c6030b79e2897c18ffeb80b694344898b033890456b",
+    "pixelsSha256": "4b73c1ca254f666792bc3c77325078236131f41a0868575035e787fa3128ccaf"
+  },
+  "ui_play_text_sc_04.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_sc_04.png",
+    "width": 696,
+    "height": 132,
+    "source": "data/ui/gameui/ui_play_text_sc_04.tga",
+    "sha256": "934428a0495c764f9f3db138fc8445f2fd93c8b5d6ed01fcf805bcc5e63eca5b",
+    "pixelsSha256": "c2e2087e2cb544d284f47efa56343f1b61a617b7197ccdd4981e8983b6ac6560"
+  },
+  "ui_play_text_sc_05.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_sc_05.png",
+    "width": 696,
+    "height": 120,
+    "source": "data/ui/gameui/ui_play_text_sc_05.tga",
+    "sha256": "8d28602f6339ec380c259128270d7946714b8a7f12d4555dbb110fcba5060524",
+    "pixelsSha256": "8d3769569aa66193ec5f9b107f835ef282d0ea6134a2a114b08bf29a09351e80"
+  },
+  "ui_play_text_sc_06.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_sc_06.png",
+    "width": 696,
+    "height": 116,
+    "source": "data/ui/gameui/ui_play_text_sc_06.tga",
+    "sha256": "9db3d02c79168706d6d28bd17fc79064f657e133d89d46b642c1fde4bb0de008",
+    "pixelsSha256": "d3def7afd47e6dcaf9756e4e2ab98d901a5d1c30bb81b531008bdaf7a886077a"
+  },
+  "ui_play_text_sc_07.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_sc_07.png",
+    "width": 696,
+    "height": 108,
+    "source": "data/ui/gameui/ui_play_text_sc_07.tga",
+    "sha256": "9ed4021e17a61116f8ca6cf039979d89e9d9956eddfdc5805ec97797aad214d3",
+    "pixelsSha256": "da6fc359d6fabf5255679f82e23a765827ac116278b1ca9cdfd873a832af716c"
+  },
+  "ui_play_text_pc_01.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_pc_01.png",
+    "width": 728,
+    "height": 280,
+    "source": "data/ui/gameui/ui_play_text_pc_01.tga",
+    "sha256": "457fb19413fc13dcaadf9a1403cf047719a66872ef33ea42f422ea9586801be8",
+    "pixelsSha256": "d9b0a0209f5f604a56392536e4d2514b02ee04f323584309be9510d8b7e7d14d"
+  },
+  "ui_play_text_pc_02.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_pc_02.png",
+    "width": 728,
+    "height": 188,
+    "source": "data/ui/gameui/ui_play_text_pc_02.tga",
+    "sha256": "8ae563b87953046b365ea2c67ac726a615f05119cb5a9131de27cde84a3ebdc4",
+    "pixelsSha256": "05ee51f0eb497e5b476dbc4b1dd709d4f5afe8d9378154d304f211129d211b11"
+  },
+  "ui_play_text_pc_03.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_pc_03.png",
+    "width": 728,
+    "height": 132,
+    "source": "data/ui/gameui/ui_play_text_pc_03.tga",
+    "sha256": "1b35feae20d7f34ff3e4d5b35558f5975fcd22393f2172b8f0940ade30e21bc5",
+    "pixelsSha256": "21ff47b3a19b2fedbc87ae70f9e264c7f3b002a8f8844a2b754378216fa91f1b"
+  },
+  "ui_play_text_pc_04.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_pc_04.png",
+    "width": 728,
+    "height": 112,
+    "source": "data/ui/gameui/ui_play_text_pc_04.tga",
+    "sha256": "a158a11449ef52f7894f14decba6bb830904d843b695d2a4ef0ceb8d495fe338",
+    "pixelsSha256": "bf6db4e11a56caaeda8efa48c073be67cbadbd6dca6be2963a6af18843caed92"
+  },
+  "ui_play_text_pc_05.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_pc_05.png",
+    "width": 728,
+    "height": 96,
+    "source": "data/ui/gameui/ui_play_text_pc_05.tga",
+    "sha256": "68e37f86e24d47d4725557fb326a4cf935287fccd2ed2ead4af9ca3ec535442a",
+    "pixelsSha256": "59de16f6865c1d81d21a4eb84c33c17d9221890fcdd2c29fcc0c868d6eb9207e"
+  },
+  "ui_play_text_pc_06.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_pc_06.png",
+    "width": 728,
+    "height": 80,
+    "source": "data/ui/gameui/ui_play_text_pc_06.tga",
+    "sha256": "7c671dccbeb038016915e777399a48dd8532807986127e21b97261031c8d7828",
+    "pixelsSha256": "11e8de475a7c930c5c948081706a63d7dfbf4b562bef7a1eef864b29398e45e8"
+  },
+  "ui_play_text_tover_01.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_tover_01.png",
+    "width": 700,
+    "height": 128,
+    "source": "data/ui/gameui/ui_play_text_tover_01.tga",
+    "sha256": "669fe6c257556c4bbfde8bc5166af83c4f3bafd7a2254add340948f455d837c9",
+    "pixelsSha256": "40a2c079e863058f0a2b68c49e445e29ad0f109ca0cf68343e30da154b07065e"
+  },
+  "ui_play_text_tover_02.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_tover_02.png",
+    "width": 700,
+    "height": 128,
+    "source": "data/ui/gameui/ui_play_text_tover_02.tga",
+    "sha256": "3d7c076b7e880f51841d249fe3d674a0d79f1304730bd214f150e9fcaf96cf33",
+    "pixelsSha256": "2a17d8bfa78a37e988b71c9608b4522810cd1e39f30f481e4090bad1eae8016e"
+  },
+  "ui_play_text_tover_03.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_tover_03.png",
+    "width": 700,
+    "height": 128,
+    "source": "data/ui/gameui/ui_play_text_tover_03.tga",
+    "sha256": "eed1263a9ecd671f2928e97af25238b5296c89fa7ef7fe9e01c1f361ac68f03f",
+    "pixelsSha256": "6b7da631dccdaf8208cefe1d90fde3f4ac4e6f134c0bc404c87a71fbe35c97b0"
+  },
+  "ui_play_text_tover_04.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_tover_04.png",
+    "width": 700,
+    "height": 128,
+    "source": "data/ui/gameui/ui_play_text_tover_04.tga",
+    "sha256": "2876be800fa4ea22b2a77d8419e18097aa7ea997f507c16ce4d3afe6899f894a",
+    "pixelsSha256": "fbd823727b32e86ee47b1fbaf4cc4e7c6e013c0c5bf0d76f551c0ebcfbf6740f"
+  },
+  "ui_play_text_tover_05.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_tover_05.png",
+    "width": 700,
+    "height": 128,
+    "source": "data/ui/gameui/ui_play_text_tover_05.tga",
+    "sha256": "c3818decfb9bc4549e43abe1485acd7ecf2c8fd920a85bd07cff845ff37e8c83",
+    "pixelsSha256": "8a279b5ee6e92141d9ab3e22d911b6eeedd1be75e1d319eb92c00ea3a35f19cf"
+  },
+  "ui_play_text_tover_06.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_tover_06.png",
+    "width": 700,
+    "height": 128,
+    "source": "data/ui/gameui/ui_play_text_tover_06.tga",
+    "sha256": "1077388261e87cd6e8a9f2f536c5eb46c88c212d5396defbcfc9c54a204d023b",
+    "pixelsSha256": "9cf6cd0207d15cc991c6b75fa1bd66da4e3519a1d065223284e766e474b5040c"
+  },
+  "ui_play_result_smalllose.dds": {
+    "url": "/assets/ui/gameui--ui_play_result_smalllose.png",
+    "width": 300,
+    "height": 120,
+    "source": "data/ui/gameui/ui_play_result_smalllose.dds",
+    "sha256": "3f0a69b5f9526fb4e5837ce85765359254fa8a9a2fe4b74d62bf4df8175fbb12",
+    "pixelsSha256": "d47cb9347e2382cbf7bfdf02bd00f50e2d80cd9f60ed133719da129c0bae23b5"
+  },
+  "ui_play_result_smallwin.dds": {
+    "url": "/assets/ui/gameui--ui_play_result_smallwin.png",
+    "width": 300,
+    "height": 120,
+    "source": "data/ui/gameui/ui_play_result_smallwin.dds",
+    "sha256": "d4f7d5340bfa86008cb3a53a0104db7174a2923642f49b79911972df2c5472da",
+    "pixelsSha256": "0ee61dfd7cc01c2411fab05ae881f54fad6eab38debb37ddb750e23aade40c29"
+  },
+  "ui_play_result_smallto.dds": {
+    "url": "/assets/ui/gameui--ui_play_result_smallto.png",
+    "width": 300,
+    "height": 120,
+    "source": "data/ui/gameui/ui_play_result_smallto.dds",
+    "sha256": "e1775ecc3a10df5d6808e6e92839f60b8f08878f9f30aff70671d2d7f0f5d89f",
+    "pixelsSha256": "5c513d3286870399f998e29778b08bf66557dcf7f639b0dd26ebd1355d2d4b3b"
+  },
+  "ui_play_result_table.dds": {
+    "url": "/assets/ui/gameui--ui_play_result_table.png",
+    "width": 428,
+    "height": 340,
+    "source": "data/ui/gameui/ui_play_result_table.dds",
+    "sha256": "43be6bef5c58897d77e1c68972e1040fdfb11603ec083c3b933b9141e16ae947",
+    "pixelsSha256": "63560fea6ae63e47ba1fa713441340ff81400736a87f80fd9d7080e0e56493d0"
+  },
+  "ui_play_result_mytag.dds": {
+    "url": "/assets/ui/gameui--ui_play_result_mytag.png",
+    "width": 428,
+    "height": 32,
+    "source": "data/ui/gameui/ui_play_result_mytag.dds",
+    "sha256": "4d69535963c661cf8bfca612755a729f501966181b53894ad1e34713badae4a5",
+    "pixelsSha256": "83dce2a8882742634775bc78cf68bfa78403803dc86b7c005f5f36c4f8a832d5"
+  },
+  "ui_play_result_lvuptag.dds": {
+    "url": "/assets/ui/gameui--ui_play_result_lvuptag.png",
+    "width": 52,
+    "height": 20,
+    "source": "data/ui/gameui/ui_play_result_lvuptag.dds",
+    "sha256": "aa8ece33d243bb51ede18f70c56f1bb5170ee3ce4e7ca038cc30ad73a75d47d7",
+    "pixelsSha256": "f4d546b4a12a2eb4b6121cc66b4bf418b4904446d417ae7b1795e72d3cc9541b"
+  },
+  "ui_play_result_cashplus.dds": {
+    "url": "/assets/ui/gameui--ui_play_result_cashplus.png",
+    "width": 174,
+    "height": 115,
+    "source": "data/ui/gameui/ui_play_result_cashplus.dds",
+    "sha256": "996f4355ba6ced97708cc46b6131acca33d14348213a3391000071d2bc008376",
+    "pixelsSha256": "c0d39cdb04702f5ba2542815d05d901954c5b0c37c0b42575d63e3adab0ff927"
+  },
+  "ui_play_result_mark_1st.dds": {
+    "url": "/assets/ui/gameui--ui_play_result_mark_1st.png",
+    "width": 24,
+    "height": 16,
+    "source": "data/ui/gameui/ui_play_result_mark_1st.dds",
+    "sha256": "57a1b9d420f2e658b47d6bf53c3cf13fdec279446a919ffdaa139f7e11990719",
+    "pixelsSha256": "c3af04585ba630fbe4d0797b87f12af5aebc5eeb565989f13cfab34c91cf229d"
+  },
+  "ui_play_result_mark_2nd.dds": {
+    "url": "/assets/ui/gameui--ui_play_result_mark_2nd.png",
+    "width": 24,
+    "height": 16,
+    "source": "data/ui/gameui/ui_play_result_mark_2nd.dds",
+    "sha256": "917db73d26a3667ac083ae338f5de5dd8b4dbb117806b4a984218708b258f6ff",
+    "pixelsSha256": "c25e29005316303132ceedc02226ec6f7a52a6c7feb01d0c6ce925f1a6315484"
+  },
+  "ui_play_result_mark_3rd.dds": {
+    "url": "/assets/ui/gameui--ui_play_result_mark_3rd.png",
+    "width": 24,
+    "height": 16,
+    "source": "data/ui/gameui/ui_play_result_mark_3rd.dds",
+    "sha256": "6f57521128c12d097d989fc405fc7785b1394a5157cc53a5278dddf3111f49d2",
+    "pixelsSha256": "108e627aa69b852ad42ad5dd849a237bb65bdf4b947aa40c2b16cc8b34926f56"
+  },
+  "ui_play_result_mark_4th.dds": {
+    "url": "/assets/ui/gameui--ui_play_result_mark_4th.png",
+    "width": 24,
+    "height": 16,
+    "source": "data/ui/gameui/ui_play_result_mark_4th.dds",
+    "sha256": "8329e6a73dff1c2a33c84e58dff0bcd4882f7eb9fea3d08703543f4b3a12c84b",
+    "pixelsSha256": "d0b9eac90b04c28ba571002f824ee4bd4852510c3195bc4ec8c2b645fcdc9be7"
+  },
+  "ui_play_result_mark_5th.dds": {
+    "url": "/assets/ui/gameui--ui_play_result_mark_5th.png",
+    "width": 24,
+    "height": 16,
+    "source": "data/ui/gameui/ui_play_result_mark_5th.dds",
+    "sha256": "4dec52d5344f4b3aa528ec49d427d02950d676db5ec387691e59ec5699e59aaf",
+    "pixelsSha256": "7cba9b24a216b277b9ae0d0cfeb7f56909a35af57212e1f1c3d4e33b0a6a8aa9"
+  },
+  "ui_play_result_mark_6th.dds": {
+    "url": "/assets/ui/gameui--ui_play_result_mark_6th.png",
+    "width": 24,
+    "height": 16,
+    "source": "data/ui/gameui/ui_play_result_mark_6th.dds",
+    "sha256": "2388067b2796321997e7ea5b16ef145b2e63047a0585f69509bb080af1547bcb",
+    "pixelsSha256": "592acd7585f20c786131e968ecf2323a2f67fb4643851a0f00beb20d39122b59"
+  },
+  "ui_play_result_mark_7th.dds": {
+    "url": "/assets/ui/gameui--ui_play_result_mark_7th.png",
+    "width": 24,
+    "height": 16,
+    "source": "data/ui/gameui/ui_play_result_mark_7th.dds",
+    "sha256": "530ad1efeeb5401df085744487865f477ddce51b4228319aab64f1a55dbbdfec",
+    "pixelsSha256": "d457ca41219b05e202f718081c808363f5fa814682e6fa1ee0cb19afa47b4017"
+  },
+  "ui_play_result_mark_8th.dds": {
+    "url": "/assets/ui/gameui--ui_play_result_mark_8th.png",
+    "width": 24,
+    "height": 16,
+    "source": "data/ui/gameui/ui_play_result_mark_8th.dds",
+    "sha256": "65b0457f7e0b7e8e6ac23b3821eafe98f99cb75d2241d2f3248bebff80cbd9d8",
+    "pixelsSha256": "2a69bec6c2cf30cc2ad124b356cfad7fcaffcaa23e55b5bbd106e64ea317be1e"
+  },
+  "ui_play_result_stamp.dds": {
+    "url": "/assets/ui/gameui--ui_play_result_stamp.png",
+    "width": 132,
+    "height": 132,
+    "source": "data/ui/gameui/ui_play_result_stamp.dds",
+    "sha256": "febda967d1139a7d35ab3902d7746f1e604c501adcb87f8eb40dbaa36aefb45a",
+    "pixelsSha256": "c35071a18ce2edc51da2f0a629605c92976cebe80c56380e753641663ebdf8a5"
+  },
+  "ui_play_text_count3_01.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_count3_01.png",
+    "width": 540,
+    "height": 540,
+    "source": "data/ui/gameui/ui_play_text_count3_01.tga",
+    "sha256": "2217937cbb4a7139d59f92eca71486789140fe8c0b425336f726d3fc9eb81536",
+    "pixelsSha256": "e5a180ee6c632127b5378f3ad577f407d4d3f4b6a1dacdf09d1fcbfbe70de23b"
+  },
+  "ui_play_text_count3_02.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_count3_02.png",
+    "width": 380,
+    "height": 380,
+    "source": "data/ui/gameui/ui_play_text_count3_02.tga",
+    "sha256": "dac942246b35bce1a54aeedeb268c168b1bf52d601b39b1e70107cc72ba03785",
+    "pixelsSha256": "027e8c974a8fb4e606c7f184f2de8f010fa4c947fc2f51bb74146315116a27c5"
+  },
+  "ui_play_text_count3_03.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_count3_03.png",
+    "width": 300,
+    "height": 300,
+    "source": "data/ui/gameui/ui_play_text_count3_03.tga",
+    "sha256": "00fa86c897ded5cc2e1199d2fde3c6475d7da375f52ea6ff2a24bf14dc477a88",
+    "pixelsSha256": "1a626db41ca63821f4c8332ad7bb1211683dd001b150955fb81a7c9f51310738"
+  },
+  "ui_play_text_count3_04.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_count3_04.png",
+    "width": 256,
+    "height": 256,
+    "source": "data/ui/gameui/ui_play_text_count3_04.tga",
+    "sha256": "ce146777aa7563777608f12c5fb06c099ccbea616db9b3d81d1d89794a6e1318",
+    "pixelsSha256": "6dc48609727e817dada949a4937ecca1201c16b785e1eded2203a728bb1a0d5e"
+  },
+  "ui_play_text_count3_05.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_count3_05.png",
+    "width": 240,
+    "height": 240,
+    "source": "data/ui/gameui/ui_play_text_count3_05.tga",
+    "sha256": "fee35f49394834520ef4120427ce6b53bb0cf7c6f702f978da7b7325f9cdba02",
+    "pixelsSha256": "4d51246a3fc605d4c881b9ce4ec5acf841734c00d0190802eb60b63f13488f25"
+  },
+  "ui_play_text_count3_06.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_count3_06.png",
+    "width": 228,
+    "height": 228,
+    "source": "data/ui/gameui/ui_play_text_count3_06.tga",
+    "sha256": "e8654e2bd8ef9cbe456c75315b7c215893f87907ce5bebb9fde904e90d8e29ef",
+    "pixelsSha256": "f255bf965f61bee209e2b71da87627c339bdd08966746c8ab19095f5521e8f66"
+  },
+  "ui_play_text_count3_07.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_count3_07.png",
+    "width": 216,
+    "height": 216,
+    "source": "data/ui/gameui/ui_play_text_count3_07.tga",
+    "sha256": "a647aded30eebf360f7978a91d407cfedc332211bf6b7d4b959490ce4629d790",
+    "pixelsSha256": "7a6f30c0d281499059f62655c41104c542ff3b312ef7cf868d645938b2ce2fee"
+  },
+  "ui_play_text_count2_01.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_count2_01.png",
+    "width": 540,
+    "height": 540,
+    "source": "data/ui/gameui/ui_play_text_count2_01.tga",
+    "sha256": "e68ce8debcf717d98d0e437eeb0d3f9d7a1b272d4fdd8980ddd9604a2917c23d",
+    "pixelsSha256": "d5e310c0238ebc866fddab5b6e4b4f1638e93cf0144efe2c11ca7d713aa6f82e"
+  },
+  "ui_play_text_count2_02.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_count2_02.png",
+    "width": 380,
+    "height": 380,
+    "source": "data/ui/gameui/ui_play_text_count2_02.tga",
+    "sha256": "7effbea784c877cbf64ea5e69aadc03dbece1b97f3a713777f9fe18869bf7add",
+    "pixelsSha256": "30c07ec02feba368374dae8d82664dcc6251a19a1a818aaf425b0b47bae368eb"
+  },
+  "ui_play_text_count2_03.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_count2_03.png",
+    "width": 300,
+    "height": 300,
+    "source": "data/ui/gameui/ui_play_text_count2_03.tga",
+    "sha256": "143134c68b7f394b97235c42d6d8684724a7abb1b91f68e640269ad974ea5988",
+    "pixelsSha256": "6ea71ef34c95fc94f448f20bfc67588d69faefb12f489e71c189ef134b80a844"
+  },
+  "ui_play_text_count2_04.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_count2_04.png",
+    "width": 256,
+    "height": 256,
+    "source": "data/ui/gameui/ui_play_text_count2_04.tga",
+    "sha256": "89f271b7cc43874c355cf2b87140f1342182fd8f454ff192d2fb3ef75134fccb",
+    "pixelsSha256": "24c08bdaf72e483a3f077d5d5673da2d89fcd0ae5e1374183b91f333e8d704ed"
+  },
+  "ui_play_text_count2_05.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_count2_05.png",
+    "width": 240,
+    "height": 240,
+    "source": "data/ui/gameui/ui_play_text_count2_05.tga",
+    "sha256": "315d67a3c40025060a4f57e171c83da2f5599b389ec711f90bb7cd493d7058ba",
+    "pixelsSha256": "5f470369d18494b274f0c595f228538f301a7c70fb78c132c58249ab4aab4a42"
+  },
+  "ui_play_text_count2_06.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_count2_06.png",
+    "width": 228,
+    "height": 228,
+    "source": "data/ui/gameui/ui_play_text_count2_06.tga",
+    "sha256": "c69cce332286e528232ff389a81f1348768832e6fec2ca18bd5dbbe74c21a2a3",
+    "pixelsSha256": "173ea3cbf5e653a004b3d9c4937c3de82e35abac0c19eaa55a5454488b6989d4"
+  },
+  "ui_play_text_count2_07.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_count2_07.png",
+    "width": 216,
+    "height": 216,
+    "source": "data/ui/gameui/ui_play_text_count2_07.tga",
+    "sha256": "100abcdf0d87b1ce5919a6df86011f865d21bb36f54d03c0f17efe3c34a1e9ad",
+    "pixelsSha256": "e96a6aa2cbb6228c6dd3c7ae39ab670aa8b3f783dc569b57fd43b07e6653505a"
+  },
+  "ui_play_text_count1_01.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_count1_01.png",
+    "width": 540,
+    "height": 540,
+    "source": "data/ui/gameui/ui_play_text_count1_01.tga",
+    "sha256": "c8238913a51170b96221cbb5926e33673ac6abb883f6452cf120cc64990ca9ae",
+    "pixelsSha256": "f4ffbd977976fb5e49d8f893a5e5fa0753a885890e60b1c5a891464d93641b84"
+  },
+  "ui_play_text_count1_02.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_count1_02.png",
+    "width": 380,
+    "height": 380,
+    "source": "data/ui/gameui/ui_play_text_count1_02.tga",
+    "sha256": "1ec2cc1a580a29c6a6684e9b2ef33204145eb6e51c7ced41679ca3d6c40be1bc",
+    "pixelsSha256": "d994e8244d6c245fc3deee192ea9e1f2d4d5c2c02b5bb922008045fcca8955df"
+  },
+  "ui_play_text_count1_03.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_count1_03.png",
+    "width": 300,
+    "height": 300,
+    "source": "data/ui/gameui/ui_play_text_count1_03.tga",
+    "sha256": "fb9ad746f90c187ab73f273b17c44611bf5bd9830b869abc1a1c1b6609ac8ff9",
+    "pixelsSha256": "00a360010190d1ef2d2818f236052213a15c655cf69d06c64b44e027926b2f32"
+  },
+  "ui_play_text_count1_04.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_count1_04.png",
+    "width": 256,
+    "height": 256,
+    "source": "data/ui/gameui/ui_play_text_count1_04.tga",
+    "sha256": "adc10cae86af79f05011d2b0eb6d5c6d8f48e902393a08bbfeb1813652ccb42d",
+    "pixelsSha256": "7df902cfb2c6e4c0f56d09773287ad7113c5a35a9c260b6bd1440bcf028464d6"
+  },
+  "ui_play_text_count1_05.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_count1_05.png",
+    "width": 240,
+    "height": 240,
+    "source": "data/ui/gameui/ui_play_text_count1_05.tga",
+    "sha256": "1813f50c35b9459fb0e1afaaf5af7335403eb8ea13ed315d005e4a5fa0a10f0b",
+    "pixelsSha256": "d1c7e20daf22890c4e427c11434ac156f18e96e98fc3b92d9b27262b1b2a0bd5"
+  },
+  "ui_play_text_count1_06.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_count1_06.png",
+    "width": 228,
+    "height": 228,
+    "source": "data/ui/gameui/ui_play_text_count1_06.tga",
+    "sha256": "a11126b2fe810e56bf0a040c289ec7cabdc67354e09f741896599c985741fb04",
+    "pixelsSha256": "08670651a8017dd6b0eb0effa4a1f8660844ec08d6c1465c3a44078ff84e4fcd"
+  },
+  "ui_play_text_count1_07.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_count1_07.png",
+    "width": 216,
+    "height": 216,
+    "source": "data/ui/gameui/ui_play_text_count1_07.tga",
+    "sha256": "29c2f384fcefc6c3b862a8db385afae49b496c9c3c4ae363ec7b934d6f970bd1",
+    "pixelsSha256": "baa7868ad4752268048e065a32e98981d541b0b01fc3e67f6c9d4ebd684bab6f"
+  },
+  "ui_play_text_bout_01.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_bout_01.png",
+    "width": 748,
+    "height": 144,
+    "source": "data/ui/gameui/ui_play_text_bout_01.tga",
+    "sha256": "858722999de16fe4c10df8fa572350e4606c3218da4d538fe87c0935a9674ae8",
+    "pixelsSha256": "be1b2c13d36a09a0600b1db0fbde74e5b71dc0774badd1e7cd6d1133ea18e204"
+  },
+  "ui_play_text_bout_02.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_bout_02.png",
+    "width": 651,
+    "height": 144,
+    "source": "data/ui/gameui/ui_play_text_bout_02.tga",
+    "sha256": "ecc5d33c0b7ede18ecf8652ccd4576272dc2e8c6692579bbb150ea7434944fdb",
+    "pixelsSha256": "af6d37618ae7fad0914c6a56d5ad646a0db61aed11a52a63c21f8ce9d1cecd52"
+  },
+  "ui_play_text_bout_03.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_bout_03.png",
+    "width": 602,
+    "height": 144,
+    "source": "data/ui/gameui/ui_play_text_bout_03.tga",
+    "sha256": "cfbff2b8b5cc44ba46671975609e7c3e5a421a776ab49b64ed3d15fabb9deb5a",
+    "pixelsSha256": "737b20a6487b8a33970411e22a5a163e425e010c38cb9ebbb76ec0b9befe4bbe"
+  },
+  "ui_play_text_bout_04.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_bout_04.png",
+    "width": 579,
+    "height": 144,
+    "source": "data/ui/gameui/ui_play_text_bout_04.tga",
+    "sha256": "d09110c5e87ba673e578bf183bf0d15c2e094b7928bf5f5e0eede389bee6d2de",
+    "pixelsSha256": "bb637c239ffaee7bb1f5af7fb15a998a9e5a6268e8ef9036c9880ffb44a11c45"
+  },
+  "ui_play_text_bout_05.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_bout_05.png",
+    "width": 567,
+    "height": 144,
+    "source": "data/ui/gameui/ui_play_text_bout_05.tga",
+    "sha256": "d877c4ba285da434a6d2dc8d664905f5e607dd6180f710bba26ea8cadabe386a",
+    "pixelsSha256": "ce89ea561a64d94dfec0b6f92683fe0a34c51076e26b094c63cb79e433889e20"
+  },
+  "ui_play_text_bout_06.tga": {
+    "url": "/assets/ui/gameui--ui_play_text_bout_06.png",
+    "width": 555,
+    "height": 146,
+    "source": "data/ui/gameui/ui_play_text_bout_06.tga",
+    "sha256": "adbf4a84a9cb4ed5e79848500ca6b5f292b1187ad60a23ac55feb387070dc412",
+    "pixelsSha256": "05e5c5d97340f45bb6d449fa7df215de4885d9bb4fdcc3ceac4fcbd60900c4e7"
+  },
+  "fg_010.tga": {
+    "url": "/assets/ui/gameui--fg_010.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_010.tga",
+    "sha256": "ce0c3cf755232824e6b3d5658697c3a8d5dd5c1151ac63e2d69e634dc7c6f31b",
+    "pixelsSha256": "72383ab73516dd10484312077fd5bd8ddc231f93325b408d725c082acb0b2139"
+  },
+  "fg_011.tga": {
+    "url": "/assets/ui/gameui--fg_011.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_011.tga",
+    "sha256": "9b784cfb22f04a518733955a6dc1f0427c4c42cf5775bd310f50e4654e351f7a",
+    "pixelsSha256": "41718c1d9cb9b8ce97a8314b1f73360f2dd8f948d7e663d66785c2ecef0a31fa"
+  },
+  "fg_012.tga": {
+    "url": "/assets/ui/gameui--fg_012.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_012.tga",
+    "sha256": "16879a86f374679b64692babfac0ceaf0afa954be548dd0af310ee923d5066d7",
+    "pixelsSha256": "aa7590a5bfa74dc226ad3de6ddc12c6a8bbeeeadd02a45716699bb546cea64ac"
+  },
+  "fg_020.tga": {
+    "url": "/assets/ui/gameui--fg_020.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_020.tga",
+    "sha256": "633bac12396273d29739596e15bef9f1e040869dfae5d059a0465456b8d893a5",
+    "pixelsSha256": "bf0872f299bdddb02cf4c6b6047f3b10159c9eec4fb3939953226ed17a00f8d2"
+  },
+  "fg_021.tga": {
+    "url": "/assets/ui/gameui--fg_021.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_021.tga",
+    "sha256": "97f6d1a4cdf7eae2ddf986f1ed17eec28fa54f9f441dc15e67d0998110bc8478",
+    "pixelsSha256": "e9679efe4d1df3c72acf573d182a8a4fbed3490f49d87bc1094efcb80d83f07e"
+  },
+  "fg_022.tga": {
+    "url": "/assets/ui/gameui--fg_022.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_022.tga",
+    "sha256": "84c15beef9f9f36fb3f4398fec5afc245982dfff92ae91d53b5d84f499aaeb16",
+    "pixelsSha256": "dfa05356cdfd48530fa07cf5e4ce6311253ace8142c43450c1440b5492fffdfd"
+  },
+  "fg_030.tga": {
+    "url": "/assets/ui/gameui--fg_030.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_030.tga",
+    "sha256": "dad48c4b19d95afd0ecf1c14fd37f248c45dddcd3d56b0ec357ac5b1b64f531d",
+    "pixelsSha256": "277bfefa981211ab89bc2ab0fa294a913ea4bbe9d783b2efa17a61af4ecee0eb"
+  },
+  "fg_031.tga": {
+    "url": "/assets/ui/gameui--fg_031.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_031.tga",
+    "sha256": "a32141f8926bb0e1837417449efc8c6e35c11f46b99e69ece48a9c673b394eb9",
+    "pixelsSha256": "9d66b29d10d90ac248064e9079924ac1bc4b04d8d518b03f549bd19c57183bc9"
+  },
+  "fg_032.tga": {
+    "url": "/assets/ui/gameui--fg_032.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_032.tga",
+    "sha256": "958b170a6f4602f1458659b4170077c0a9bad35426e853b148f335c03fb10567",
+    "pixelsSha256": "d21d5e2419b36170d7f5220690753d3900acb7b961d71524ef6f6e1848043edb"
+  },
+  "fg_040.tga": {
+    "url": "/assets/ui/gameui--fg_040.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_040.tga",
+    "sha256": "e511c312bf7224b86d718095ac4b63243bffc04588e3d7cd7dd33a69f2a45b85",
+    "pixelsSha256": "2c41efed046412e84e3488cf4b9b83d6241fe36d572526e5ce94ea0b79153a01"
+  },
+  "fg_050.tga": {
+    "url": "/assets/ui/gameui--fg_050.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_050.tga",
+    "sha256": "d17ac021366374cea329aab9b255930e45499a97a73fc2032d9b662bba99b86e",
+    "pixelsSha256": "672203eac412112f03f8bea07d28020d1a35088b5801b9194fde86d8e2224641"
+  },
+  "fg_060.tga": {
+    "url": "/assets/ui/gameui--fg_060.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_060.tga",
+    "sha256": "b4f927d00832a316d33645624477c570adae63be86e5228bbd290753d9b06d15",
+    "pixelsSha256": "b0b13c3c477ed30fb1248bfb74c8531715b2d7f69977e6949262573de1395930"
+  },
+  "fg_070.tga": {
+    "url": "/assets/ui/gameui--fg_070.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_070.tga",
+    "sha256": "d2108160dc2c87e92861dfc608a14112a4d2ec8eda32fd7167e724307269397b",
+    "pixelsSha256": "dde4d97b1cebb896a78a7e9eee7718ff8c96873324e559f34e8515cea8e9e024"
+  },
+  "fg_080.tga": {
+    "url": "/assets/ui/gameui--fg_080.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_080.tga",
+    "sha256": "52e28caa3024903841727a63ecc6ee10f2d039ddb38bedbb166508a2f6152710",
+    "pixelsSha256": "be3c2e33deee68ca7c2d559b63261289325d22a80fdcc198b8fb42210475568c"
+  },
+  "fg_090.tga": {
+    "url": "/assets/ui/gameui--fg_090.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_090.tga",
+    "sha256": "50c0358e76cace4652b5bfcd2bc9f4fc8e6a48f7b9da5be112296eff97bbac12",
+    "pixelsSha256": "0653e5c8c71b3ee82fa02e99e898842b6cb50123017ab4ee42513748bd32b1c2"
+  },
+  "fg_100.tga": {
+    "url": "/assets/ui/gameui--fg_100.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_100.tga",
+    "sha256": "c4cc2722a436369e9c72bf38ff014902910515cd3dd8103e29076d38d80b2b4d",
+    "pixelsSha256": "500c810ece7b2e2d3c574c802de0786e8525103f49b6c7c42cac555be604c3ec"
+  },
+  "fg_110.tga": {
+    "url": "/assets/ui/gameui--fg_110.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_110.tga",
+    "sha256": "dad48c4b19d95afd0ecf1c14fd37f248c45dddcd3d56b0ec357ac5b1b64f531d",
+    "pixelsSha256": "277bfefa981211ab89bc2ab0fa294a913ea4bbe9d783b2efa17a61af4ecee0eb"
+  },
+  "fg_120.tga": {
+    "url": "/assets/ui/gameui--fg_120.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_120.tga",
+    "sha256": "633bac12396273d29739596e15bef9f1e040869dfae5d059a0465456b8d893a5",
+    "pixelsSha256": "bf0872f299bdddb02cf4c6b6047f3b10159c9eec4fb3939953226ed17a00f8d2"
+  },
+  "fg_130.tga": {
+    "url": "/assets/ui/gameui--fg_130.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_130.tga",
+    "sha256": "ce0c3cf755232824e6b3d5658697c3a8d5dd5c1151ac63e2d69e634dc7c6f31b",
+    "pixelsSha256": "72383ab73516dd10484312077fd5bd8ddc231f93325b408d725c082acb0b2139"
+  },
+  "fg_140.tga": {
+    "url": "/assets/ui/gameui--fg_140.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_140.tga",
+    "sha256": "e511c312bf7224b86d718095ac4b63243bffc04588e3d7cd7dd33a69f2a45b85",
+    "pixelsSha256": "2c41efed046412e84e3488cf4b9b83d6241fe36d572526e5ce94ea0b79153a01"
+  },
+  "fg_150.tga": {
+    "url": "/assets/ui/gameui--fg_150.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_150.tga",
+    "sha256": "d17ac021366374cea329aab9b255930e45499a97a73fc2032d9b662bba99b86e",
+    "pixelsSha256": "672203eac412112f03f8bea07d28020d1a35088b5801b9194fde86d8e2224641"
+  },
+  "fg_160.tga": {
+    "url": "/assets/ui/gameui--fg_160.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_160.tga",
+    "sha256": "b4f927d00832a316d33645624477c570adae63be86e5228bbd290753d9b06d15",
+    "pixelsSha256": "b0b13c3c477ed30fb1248bfb74c8531715b2d7f69977e6949262573de1395930"
+  },
+  "fg_170.tga": {
+    "url": "/assets/ui/gameui--fg_170.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_170.tga",
+    "sha256": "d2108160dc2c87e92861dfc608a14112a4d2ec8eda32fd7167e724307269397b",
+    "pixelsSha256": "dde4d97b1cebb896a78a7e9eee7718ff8c96873324e559f34e8515cea8e9e024"
+  },
+  "fg_180.tga": {
+    "url": "/assets/ui/gameui--fg_180.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_180.tga",
+    "sha256": "52e28caa3024903841727a63ecc6ee10f2d039ddb38bedbb166508a2f6152710",
+    "pixelsSha256": "be3c2e33deee68ca7c2d559b63261289325d22a80fdcc198b8fb42210475568c"
+  },
+  "fg_190.tga": {
+    "url": "/assets/ui/gameui--fg_190.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_190.tga",
+    "sha256": "50c0358e76cace4652b5bfcd2bc9f4fc8e6a48f7b9da5be112296eff97bbac12",
+    "pixelsSha256": "0653e5c8c71b3ee82fa02e99e898842b6cb50123017ab4ee42513748bd32b1c2"
+  },
+  "fg_200.tga": {
+    "url": "/assets/ui/gameui--fg_200.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_200.tga",
+    "sha256": "c4cc2722a436369e9c72bf38ff014902910515cd3dd8103e29076d38d80b2b4d",
+    "pixelsSha256": "500c810ece7b2e2d3c574c802de0786e8525103f49b6c7c42cac555be604c3ec"
+  },
+  "fg_210.tga": {
+    "url": "/assets/ui/gameui--fg_210.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_210.tga",
+    "sha256": "71c89baff45e097db94bc44c609bf0480fe81f8ee60aa8d90350792da48c17fb",
+    "pixelsSha256": "0343883f6daa6212d2bfa640106601a3c32c9703d5b83e8c76f46588c7a64936"
+  },
+  "fg_220.tga": {
+    "url": "/assets/ui/gameui--fg_220.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_220.tga",
+    "sha256": "0015398a57a461db1bb94ad6479e84485290f45c02074db46c9073772a2637b2",
+    "pixelsSha256": "93200b46e87cc34445c40b8420f70c43ae012cf8f240ca2d5c6c93ec7255f0c9"
+  },
+  "fg_230.tga": {
+    "url": "/assets/ui/gameui--fg_230.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_230.tga",
+    "sha256": "ec2c701b7ad8d087b12b3a593e9eb42e2e3485905d00dc0cb7378f8e5d2c9739",
+    "pixelsSha256": "ad2e3c6413f44e197b875bd6848b60afac814d18a207242e046f488d0284a764"
+  },
+  "fg_240.tga": {
+    "url": "/assets/ui/gameui--fg_240.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_240.tga",
+    "sha256": "e3b7e79670a8bce841b1add80e8dcb34207762c18311a9fc4cf4f1fabb9f8672",
+    "pixelsSha256": "e7dfadc9b41aaa7ded1d9f9f1e8c67e66570cef4292fd3af1dc80da0dc61fe14"
+  },
+  "fg_250.tga": {
+    "url": "/assets/ui/gameui--fg_250.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_250.tga",
+    "sha256": "192d14e4fca61ab6a19bf3698e386d55fe55ea806bdb491bd02eca971e2bf650",
+    "pixelsSha256": "5a2580cdee4089a10a8c759848a2e931981379c6e46149a15287481b6a5061df"
+  },
+  "fg_260.tga": {
+    "url": "/assets/ui/gameui--fg_260.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_260.tga",
+    "sha256": "6c0505f27b56f230b773a03463fd19cbe73c9d522d38563a42aa0beda9ae11fa",
+    "pixelsSha256": "c8853d8a42b43057ff4998074a4b2af9b24fe811e316406e31069d8f2cdb4e4a"
+  },
+  "fg_280.tga": {
+    "url": "/assets/ui/gameui--fg_280.png",
+    "width": 40,
+    "height": 40,
+    "source": "data/ui/gameui/fg_280.tga",
+    "sha256": "03b815557f69fff3b170095a6b844faa578fbeb97cd1d959a68e97bbe121c6ca",
+    "pixelsSha256": "737b163d51c07f9002274729fced8af1be67adebd08de7367ffc941bd0a8809f"
+  }
+}

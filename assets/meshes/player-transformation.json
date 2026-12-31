@@ -1,0 +1,232 @@
+{
+  "targetSha256": "b64283c86c6f7e77a4280559fb5f36a981c8655df848ae1e5d72ba345cb83d00",
+  "input": {
+    "defaultKey": "KeyZ",
+    "directInputScanCode": 44,
+    "supportedActions": [
+      0,
+      1,
+      2,
+      75
+    ],
+    "keyConfigOffset": 1692
+  },
+  "switch": {
+    "preparation": 32,
+    "entry": 23,
+    "exit": 24,
+    "inputReason": 1,
+    "preparedReason": 2,
+    "acceptedReason": 3,
+    "packetOpcode": 3019,
+    "formFlagOffset": 1484,
+    "alternateModelFlagOffset": 1488,
+    "specialModeFlagOffset": 1492
+  },
+  "charge": {
+    "entry": 68,
+    "hold": 69,
+    "exit": 70,
+    "abilityOffset": 164
+  },
+  "abilities": {
+    "passiveSlot": 11,
+    "compactEquipmentOffset": 58,
+    "compactPassiveOffset": 31,
+    "userPassiveOffset": 89,
+    "charge": 4010003,
+    "chargeEnhanced": [
+      4010041,
+      4010044
+    ],
+    "efficiency": 4010007,
+    "scope": "Local actor branch; the remote actor branch recognizes basic IDs only"
+  },
+  "pending": {
+    "durationMs": 5000.0,
+    "denominator": 1000.0,
+    "statBase": 1000,
+    "speedStatOffset": 104,
+    "alternateChanceStatOffset": 88,
+    "clockOffset": 23800,
+    "lastUpdateOffset": 23768,
+    "inhibitOffset": 23832,
+    "cancelActions": [
+      17,
+      18,
+      19,
+      26,
+      41
+    ],
+    "cancelReason": 0,
+    "readyActions": [
+      0,
+      1,
+      2,
+      75,
+      15,
+      16,
+      71,
+      72,
+      3,
+      73
+    ],
+    "randomModulus": 1000,
+    "randomMax": 32767
+  },
+  "protection": {
+    "flagOffset": 1504,
+    "clockOffset": 2148,
+    "ordinaryMs": 1500,
+    "shortMode": 3,
+    "shortMs": 250
+  },
+  "rest": {
+    "actions": [
+      24,
+      32
+    ],
+    "action": 0,
+    "completionOffset": 1480,
+    "motionOffset": 2324,
+    "proposedHeightOffset": 2316,
+    "heightOffset": 2168,
+    "contactOffsets": [
+      2296,
+      2308,
+      2304
+    ],
+    "externalControlOffset": 1476,
+    "scope": "Local stationary zero-height path with no contacts and no external control only"
+  },
+  "combat": {
+    "minimumActions": [
+      7,
+      8,
+      9
+    ],
+    "normalAttackOffsets": [
+      56,
+      60
+    ],
+    "transformedAttackOffsets": [
+      64,
+      68
+    ],
+    "denominator": 1000,
+    "monsterOutgoingMultiplierColumn": 12,
+    "monsterResistanceColumn": 13,
+    "monsterOutgoingMultiplierOffset": 471328,
+    "monsterResistanceOffset": 471332,
+    "incomingDivisor": 3,
+    "normalCriticalAction": 10,
+    "normalStrongReaction": 17,
+    "transformedStrongReaction": 18,
+    "criticalReaction": 19,
+    "outgoingScaleOffset": 4,
+    "incomingScaleOffset": 8,
+    "scope": "Ordinary Sector attacks before jitter; special skill/counter/bullet multipliers remain separate"
+  },
+  "travel": {
+    "speedOffset": 92,
+    "denominator": 1000,
+    "walkBonOffset": 34,
+    "runBonOffset": 38,
+    "walkJumpBonOffset": 42,
+    "runJumpBonOffset": 46,
+    "argumentStore": "float32",
+    "usesPreparationSpeed": false
+  },
+  "gauge": {
+    "denominator": 1000.0,
+    "passiveRate": 0.699999988079071,
+    "chargeRate": 1.75,
+    "chargeRate2": 3.5,
+    "drain": 2.0,
+    "efficientDrain": 0.6666666865348816,
+    "efficientActions": [
+      27,
+      28,
+      29,
+      2,
+      3
+    ],
+    "efficiencyAbilityOffset": 180,
+    "revertActions": [
+      0,
+      1,
+      2,
+      75,
+      28,
+      31
+    ],
+    "revertReason": 4
+  },
+  "evidence": [
+    "961-transform-key-input-producer.json",
+    "989-native-config-to-input-binding-copy.json",
+    "997-transform-key-caller.json",
+    "998-transform-key-options-caller.json",
+    "960-transform-entry-input-assembly.json",
+    "249-native-bot-frame-update.json",
+    "958-transform-action-state-update.json",
+    "986-transform-switch-completion-assembly.json",
+    "959-transform-request-dispatch.json",
+    "996-transform-receive-reasons.json",
+    "985-transform-entry-receive-bytes.json",
+    "1007-transform-entry-receive-tail.json",
+    "965-transformed-action-bon-select.json",
+    "970-transform-native-pose-selection.json",
+    "912-transform-gauge-tick.json",
+    "914-transform-gauge-tick-assembly.json",
+    "1002-transform-gauge-constants.json",
+    "916-transform-gauge-denominator.json",
+    "1008-transform-zero-drain-constant.json",
+    "1009-transform-request-handshake-timer.json",
+    "1012-transform-pending-timer-assembly.json",
+    "1013-transform-pending-duration-constant.json",
+    "1014-transform-collision-finalizer-assembly.json",
+    "1016-transform-protection-expiration-assembly.json",
+    "1018-transform-zero-proposal-gate.json",
+    "1021-transform-receive-special-exit.json",
+    "1004-transform-state-dispatch.json",
+    "713-native-hp-hud-field.json",
+    "1006-transform-rest-completion-assembly.json",
+    "1022-transform-flat-height-commit.json",
+    "1023-transform-local-idle-finalizer-fresh.json",
+    "1024-transform-rest-motion-caller-fresh.json",
+    "1025-transform-pending-clock-receive.json",
+    "1027-transformed-sector-outgoing-damage.json",
+    "1028-transformed-sector-incoming-damage.json",
+    "1029-transformed-movement-proposal.json",
+    "1031-transformed-monster-script-field-loader.json",
+    "1032-transformed-player-stat-source.json",
+    "921-transform-gauge-capacity-stat.json",
+    "1033-transformed-damage-unit-constant.json",
+    "1034-transformed-level-scale-caller.json",
+    "1038-transform-ability-user-projection.json",
+    "1039-transform-ability-equipment-producer.json",
+    "1040-transform-default-body-selection-fresh.json",
+    "1042-transform-bon-event-selection.json",
+    "1045-transform-fall-selector-fresh.json",
+    "1050-transform-compact-equipment-projection.json",
+    "1051-transform-user-record-store.json",
+    "1052-transform-compact-equipment-assembly.json",
+    "1055-transform-effect-linked-loop-policy.json",
+    "1056-transform-actual-room-equipment-copy.json",
+    "1057-transform-local-ability-exact-fields.json",
+    "1058-transform-character-sheet-stat-copy.json"
+  ],
+  "limitations": [
+    "Default/normal local rules only. Input support is bounded to the listed ordinary movement actions and charge69.",
+    "Rest finalization is limited to the explicit local stationary zero-height no-contact path. Other terrain/body/fluid and external-control paths remain unfinished.",
+    "Default solo preview activation and original body/effect switching are connected through a local request/receive adapter. Real packet lifecycle delivery remains unfinished.",
+    "Preview rest finalization uses the existing browser collider grounded result; it does not claim recovery of all native terrain/body/fluid queries.",
+    "Nondefault body/transbot/head-coin equipment and alternate-chance transformations remain gated until their assets/selectors are integrated.",
+    "Receive projects action/form/inhibit/clock/protection for reasons0..5; packet positions and heading are not applied.",
+    "The existing solo adapter uses unit damage scales unless supplied explicitly; native map/player level scale selection is not connected. Shared CRT and floating-point control-word parity remain unverified.",
+    "Protection expiration assumes the caller has selected a native present/active actor. Shared CRT seed/order and actual request/ack timing are not emulated.",
+    "Request/receive separation is modeled without claiming native network timing or server compatibility.",
+    "The disk key-options table is zero-initialized; defaultZ is proved by the options reset code, not disk values."
+  ]
+}

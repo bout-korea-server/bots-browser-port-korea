@@ -1,0 +1,19 @@
+# Dependencies
+web/node_modules/
+
+# Local runtime state (live DB, per-start Java builds, logs, backups, overrides)
+runtime/state/
+runtime/tools/
+web/.runtime/
+
+# Drop-in external mods (keep only the authoring guide)
+runtime/mods/*
+!runtime/mods/README.md
+
+# Python / OS / Editor
+**/__pycache__/
+*.py[cod]
+*.log
+*.err
+.DS_Store
+Thumbs.db

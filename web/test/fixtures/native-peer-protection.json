@@ -1,0 +1,41 @@
+{
+  "referenceSha256": "b473f63e45c59d3d5da67ad9e35aec720e1c17950c0656ba3ca577d611e1cc1c",
+  "method": "Unicorn x86: native SEED schedule 0x70cba0, CRC init 0x712770, send 0x70d790, receive 0x70f8b0; synthetic key and rand hook 0x771460.",
+  "keyHex": "000102030405060708090a0b0c0d0e0f",
+  "samples": [
+    {
+      "packets": [
+        "b90b00000000"
+      ],
+      "compressedHex": "789c6363d8c9cd00040004c500cb",
+      "paddingHex": "4041",
+      "counter": 16909061,
+      "protectedHex": "36979ea6a7fc15059c4c12cfb74bc967433424671abe0a37878f728235b05c9c"
+    },
+    {
+      "packets": [
+        "b90b00000000",
+        "b90b00000100"
+      ],
+      "compressedHex": "789c6363d8c9cd00046c609a9101000fdc0196",
+      "paddingHex": "404142434445464748494a4b4c",
+      "counter": 16909061,
+      "protectedHex": "f7ee0af5eae4857b827896a0d64b0e7442667b079f8130def1bf6fbb374224d0e0a1a48cff58f65431291fd656388f86"
+    },
+    {
+      "packets": [
+        "b90b00000000",
+        "b90b00000100",
+        "b90b00000200",
+        "b90b00000300",
+        "b90b00000400",
+        "b90b00000500",
+        "b90b00000600"
+      ],
+      "compressedHex": "789c6363d8c9cd00046c609a114a3341696628cd02a559a1341b0300a735059c",
+      "paddingHex": "404142434445464748494a4b4c4d4e4f",
+      "counter": 16909061,
+      "protectedHex": "c71ae1422b05b36a3146f62705558f0337aca032be16b54c9fcc67183e09b891ff153d59544a67c9de1eb8a9aa53e2df346c85beffcd974e634995ce4768c17f"
+    }
+  ]
+}
