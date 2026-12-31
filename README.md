@@ -1,4 +1,5 @@
 # BOTS Browser Port Korea
+Bout eagle, Bout cheetah, bout evolution, bout acclaim,t-bot, T-bot, ohkabots,ohka bots,bots acclaim,bot acclaim,bout korea,bout kr,bout web,bouthomepage,
 ## 바우트 한국어 웹게임 프로젝트
 
 <p align="center">
@@ -26,9 +27,6 @@
 </p>
 
 
-
-
-![바우트 메인 화면](./screenshot.png)
 
 ## 게임 소개
 
