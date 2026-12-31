@@ -1,6 +1,33 @@
 # BOTS Browser Port Korea
 ## 바우트 한국어 웹게임 프로젝트
 
+<p align="center">
+  <img src="assets/로비.png" alt="로비" width="800">
+</p>
+
+<p align="center">
+  <img src="assets/상점.png" alt="상점" width="800">
+</p>
+
+<p align="center">
+  <img src="assets/친구.png" alt="친구" width="800">
+</p>
+
+<p align="center">
+  <img src="assets/패배.png" alt="패배" width="800">
+</p>
+
+<p align="center">
+  <img src="assets/인게임.png" alt="인게임" width="800">
+</p>
+
+<p align="center">
+  <img src="assets/방만들기.png" alt="방만들" width="800">
+</p>
+
+
+
+
 ![바우트 메인 화면](./screenshot.png)
 
 ## 게임 소개
