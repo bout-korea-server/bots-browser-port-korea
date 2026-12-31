@@ -28,6 +28,8 @@ Bout eagle, Bout cheetah, bout evolution, bout acclaim,t-bot, T-bot, ohkabots,oh
 
 
 ## 게임 소개
+전체화면 와이드 해상도 키거나 끄기 :F11(단축키)
+일부 크롬브라우저, 보안성 노턴브라우저,백신이나 백신관련 VPN브라우저등에 사용시 깨짐이 발생합니다.MS엣지브라우저 최신버전업데이트후 추천합니다.
 
 추억의 온라인 게임 바우트(BOTS)를
 브라우저에서 즐길 수 있도록 개선하는
