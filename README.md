@@ -73,6 +73,10 @@ Open http://127.0.0.1:4173/ (local test account: test / test). Stop BOTS.bat sto
 클라이언트 회원가입 및 게임회원가입
 회원가입 홈페이지:http://127.0.0.1:4173/register
 
+회원가입시
+이메일주소를 입력안하면 가입이 안되는 경우가 있습니다.
+가입하단에 정상적으로 가입되었는지 확인해주세요.
+
 서버작동환경등 확인
 서버 작동 상태:http://127.0.0.1:4173/api/health
 전체화면 F11(보안브라우저, 및 일부 네트워크등 크롬브라우저 깨짐현상,microsoft edge브라우저 최신버전으로 실행시 오류없음)
@@ -84,7 +88,13 @@ Open http://127.0.0.1:4173/ (local test account: test / test). Stop BOTS.bat sto
 - 게임 UI 개선
 - 서버 구축 및 관리
 - 게임 버그 수정
+- 전체화면+와이드해상도
+- 인터페이스 약간의 고해상도지원 및 고화질 몬스터공격 및 데미지시 임펙트 단결및 프레임 수정
+- 모든 수정은 Chatgpt의 도움을 받았습니다
 
-## 게임 스크린샷
+## 원작자 및 개발,원본소스코드 저작권
 
 원작자:Andrew (andreww4Real)
+원작자소스코드:[(https://github.com/andreww4Real/bots-browser-port?utm_source=chatgpt.com)](https://github.com/andreww4Real/bots-browser-port)
+한글화 및 모든 작업:ChatGpt자동화 코딩
+
