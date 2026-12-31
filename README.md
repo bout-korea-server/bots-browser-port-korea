@@ -95,6 +95,24 @@ BOTS could not start. See the error above.
 
 원인:마리아 DB백신 오감지 및 미설치(예외및 복원후 다시 설치)
 
+## MariaDB(마리아DB)오류로 인하여 설치 어려울경우 쉽게 설치방법
+
+CMD에서 MariaDB 설치하기
+
+1. 윈도우 키 + R → cmd 입력 → Enter
+
+2. 아래 명령어를 순서대로 실행하세요.
+
+cd /d "C:\Users\user\Desktop\bots-browser-port-korea-main\bots-browser-port-korea-main"
+또는 
+압축파일을 해제후 해당 폴더에 bots-browser-port-korea-main에서 상단 검색창에 cmd입력후 아래 문구 입력
+
+powershell -NoProfile -ExecutionPolicy Bypass -File runtime/acquire-mariadb.ps1
+
+3. 설치 완료 후 기존 서버 실행 BAT 파일을 다시 실행하세요.
+
+※ 압축을 푼 폴더가 다르면 cd 명령어의 경로를 변경하세요.
+
 ## 서버구동기 및 서버 구동성공 멘트
 
 서버구동기 성공
