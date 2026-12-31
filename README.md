@@ -76,6 +76,23 @@ RuntimeError: An owned service stopped (mariadb (exit 0)); see runtime/state log
 BOTS could not start. See the error above.
 계속하려면 아무 키나 누르십시오 . . .
 
+또는 아래의 오류 문구
+added 15 packages, and audited 16 packages in 2s
+
+3 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+Traceback (most recent call last):
+  File "C:\Users\user\Desktop\bots-browser-port-korea-main\bots-browser-port-korea-main\runtime\server-stack.py", line 312, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "C:\Users\user\Desktop\bots-browser-port-korea-main\bots-browser-port-korea-main\runtime\server-stack.py", line 174, in main
+    raise RuntimeError('MariaDB binaries not found. Run: powershell -File runtime/acquire-mariadb.ps1 (or install MariaDB on PATH, or set BOTS_EXTERNAL_DB=1).')
+RuntimeError: MariaDB binaries not found. Run: powershell -File runtime/acquire-mariadb.ps1 (or install MariaDB on PATH, or set BOTS_EXTERNAL_DB=1).
+
+BOTS could not start. See the error above.
+
 원인:마리아 DB백신 오감지 및 미설치(예외및 복원후 다시 설치)
 
 ## 서버구동기 및 서버 구동성공 멘트
